@@ -10,7 +10,7 @@ import count  # noqa: E402
 import run  # noqa: E402
 
 README = (ROOT / "README.md").read_text(encoding="utf-8")
-SKILL = (ROOT / "skills/interview-me/SKILL.md").read_text(encoding="utf-8")
+SKILL = (ROOT / "skills/tough-mock-interview/SKILL.md").read_text(encoding="utf-8")
 N = count.numbers()
 
 
@@ -63,7 +63,7 @@ class Numbers(unittest.TestCase):
 
     def test_the_skill_file(self):
         name, about = re.search(r"^name: (.+)$", SKILL, re.M).group(1), re.search(r"^description: (.+)$", SKILL, re.M).group(1)
-        self.assertEqual(name, "interview-me")
+        self.assertEqual(name, "tough-mock-interview")
         self.assertLessEqual(len(about), 1024)
         self.assertLess(len(SKILL.splitlines()), 500)
 

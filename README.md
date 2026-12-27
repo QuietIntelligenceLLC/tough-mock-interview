@@ -1,27 +1,29 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" alt="Interview me: a talk in which the interviewer asks 'Which things? What was the actual disagreement between you two?' after a vague answer" width="100%">
+    <img src="assets/banner-light.png" alt="Tough mock interview: a talk in which the interviewer asks 'Which things? What was the actual disagreement between you two?' after a vague answer" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/QuietIntelligenceLLC/interview-me/actions/workflows/tests.yml"><img src="https://github.com/QuietIntelligenceLLC/interview-me/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <a href="https://github.com/QuietIntelligenceLLC/tough-mock-interview/actions/workflows/tests.yml"><img src="https://github.com/QuietIntelligenceLLC/tough-mock-interview/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent_Skill-Claude,_Codex,_Cursor_and_more-24292f?style=flat" alt="Agent Skill for Claude, Codex, Cursor and more"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f?style=flat" alt="MIT license"></a>
 </p>
 
-**interview-me** turns Claude into a job interviewer that stays in the role. It asks one question at a time. It doesn't say "great answer". When you say "in the end it all worked out", it asks how you know. For any job, not only for developers.
+**tough-mock-interview** turns Claude into a job interviewer that stays in the role. It asks one question at a time. It doesn't say "great answer". When you say "in the end it all worked out", it asks how you know. For any job, not only for developers.
 
 ## Install
 
-**In the Claude app**, also on the free plan: download [interview-me.zip](https://github.com/QuietIntelligenceLLC/interview-me/releases/latest/download/interview-me.zip), open [claude.ai/plugins](https://claude.ai/plugins), press **Add**, then **Upload plugin**, and choose the file. Skills need "Code execution and file creation", which you find under Settings, Capabilities. Then write: *interview me for a nurse job*. You can switch to voice mode in the same chat and answer out loud.
+**In the Claude app**, also on the free plan: download [tough-mock-interview.zip](https://github.com/QuietIntelligenceLLC/tough-mock-interview/releases/latest/download/tough-mock-interview.zip), open [claude.ai/plugins](https://claude.ai/plugins), press **Add**, then **Upload plugin**, and choose the file. Skills need "Code execution and file creation", which you find under Settings, Capabilities. Then write: *interview me for a nurse job*. You can switch to voice mode in the same chat and answer out loud.
 
 **In Claude Code, Codex, Cursor and others:**
 
 ```
-npx skills add QuietIntelligenceLLC/interview-me
+npx skills add QuietIntelligenceLLC/tough-mock-interview
 ```
+
+It had the name interview-me for its first half hour. The well-known [interview-me](https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me) does something else: it asks what you really want to build. Two skills with one name replace each other, so we changed ours. Now both can stay: with the two installed, "interview me for a barista job" started this one, and "interview me. I want to build a dashboard for my team" started the other.
 
 **With nothing to install:** paste [prompt 1](#1-interview-me).
 
@@ -103,8 +105,8 @@ We tested the skill in Claude Code with Sonnet 5.6, Sonnet 5.5 and Haiku 5.5. Th
 ## More
 
 - You write code? [tell-me-about-a-time](https://github.com/QuietIntelligenceLLC/tell-me-about-a-time) finds your stories in your git history, with the commit behind each claim.
-- No Claude? [This free page](https://interviewwhisperer.app/tools/interview-practice?utm_source=github&utm_medium=skill&utm_campaign=interviewme) asks you questions out loud in the browser and counts the time. No account, and your answer doesn't go to our server.
+- No Claude? [This free page](https://interviewwhisperer.app/tools/interview-practice?utm_source=github&utm_medium=skill&utm_campaign=toughmock) asks you questions out loud in the browser and counts the time. No account, and your answer doesn't go to our server.
 
-Made by [InterviewWhisperer](https://interviewwhisperer.app/?utm_source=github&utm_medium=skill&utm_campaign=interviewme). We make interview software, and this skill is free. We aren't connected with Anthropic.
+Made by [InterviewWhisperer](https://interviewwhisperer.app/?utm_source=github&utm_medium=skill&utm_campaign=toughmock). We make interview software, and this skill is free. We aren't connected with Anthropic.
 
 MIT license.
