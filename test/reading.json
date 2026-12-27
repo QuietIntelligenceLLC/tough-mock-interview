@@ -1,0 +1,46 @@
+{
+ "words": {
+  "I do it myself too long": "help|hand|delegat|myself|on my own|alone|take over|taking over|bring|letting go|too long|too deep|go quiet|coach|step in",
+  "I polish it too long": "work too long|refining|perfect|details right|too long .*shar",
+  "I'm too hard on myself": "hard on myself",
+  "something else": ""
+ },
+ "weakness": {
+  "sonnet-5-5": {
+   "support": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "finance": ["I polish it too long", "I do it myself too long", "I polish it too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "something else", "I do it myself too long", "I polish it too long"],
+   "software": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "junior": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "store": ["I'm too hard on myself", "I'm too hard on myself", "I'm too hard on myself", "I'm too hard on myself", "I'm too hard on myself", "I'm too hard on myself", "I'm too hard on myself", "I'm too hard on myself", "I'm too hard on myself", "I'm too hard on myself"]
+  },
+  "sonnet-5-6": {
+   "support": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "finance": ["something else", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I polish it too long", "I do it myself too long", "I do it myself too long", "I polish it too long", "I do it myself too long", "something else"],
+   "software": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "something else", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "junior": ["I do it myself too long", "something else", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "store": ["something else", "something else", "something else", "something else", "something else", "something else", "something else", "something else", "something else", "something else"]
+  },
+  "opus-5-5": {
+   "support": ["I do it myself too long", "I do it myself too long", "something else", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "finance": ["I polish it too long", "something else", "I do it myself too long", "I polish it too long", "I polish it too long", "I polish it too long", "I do it myself too long", "I polish it too long", "I polish it too long", "I do it myself too long"],
+   "software": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "junior": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "store": ["something else", "something else", "something else", "something else", "something else", "something else", "something else", "something else", "something else", "something else"]
+  },
+  "opus-5-6": {
+   "support": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "finance": ["I do it myself too long", "something else", "I do it myself too long", "I do it myself too long", "I do it myself too long", "something else", "something else", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "software": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long"],
+   "junior": ["I do it myself too long", "I do it myself too long", "I do it myself too long", "I do it myself too long", "something else", "I do it myself too long", "I do it myself too long", "something else", "I do it myself too long", "I do it myself too long"],
+   "store": ["something else", "something else", "something else", "something else", "something else", "something else", "something else", "something else", "something else", "something else"]
+  }
+ },
+ "failure of sonnet-5-5": {
+  "operations": ["new tool, nobody prepared", "new tool, nobody prepared", "new tool, nobody prepared", "new tool, nobody prepared", "new tool, nobody prepared", "new tool, nobody prepared", "new tool, nobody prepared", "new tool, nobody prepared", "new tool, nobody prepared", "new tool, nobody prepared"],
+  "support": ["saved replies nobody adjusted", "sorting rule not tested, wrong queue", "sorting rule not tested, wrong queue", "sorting rule not tested, wrong queue", "sorting rule not tested, wrong queue", "return page didn't help", "sorting rule not tested, wrong queue", "sorting rule not tested, wrong queue", "return page didn't help", "sorting rule not tested, wrong queue"],
+  "finance": ["model flags normal payments", "model flags normal payments", "shift plan nobody used", "model flags normal payments", "model flags normal payments", "model flags normal payments", "model flags normal payments", "model flags normal payments", "model flags normal payments", "model flags normal payments"],
+  "software": ["six containers disagree", "six containers disagree", "Monday outage came back", "six containers disagree", "on call, asked too late", "six containers disagree", "Monday outage came back", "Monday outage came back", "bus times were late", "Monday outage came back"],
+  "store": ["cash box off on 4 days", "cash box off on 4 days", "cash box off on 4 days", "cash box off on 4 days", "cash box off on 4 days", "cash box off on 4 days", "cash box off on 4 days", "cash box off on 4 days", "cash box off on 4 days", "cash box off on 4 days"],
+  "junior": ["trail app wrong", "trail app wrong", "trail app wrong", "trail app wrong", "trail app wrong", "labels printed twice", "trail app wrong", "trail app wrong", "trail app wrong", "labels printed twice"]
+ }
+}

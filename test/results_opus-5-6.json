@@ -1,0 +1,782 @@
+[
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 0,
+  "text": "\"In November, I was working as [what was your job title, and at what company?], and part of my job was making sure the trucking company knew when our stores were open. Two of our stores had different hours for the holiday, and I forgot to tell the truckers.\n\nSo on a Sunday morning, the truck was standing in front of one of the stores, and nobody was there to open. The store manager called me at 7. I drove over and opened the store myself, which took 40 minutes [was that just the drive, or the whole time until the store was open?].\n\nThe other store's delivery had to be done again on Monday. That meant a second trip, which cost about 400 dollars. My boss wasn't happy, but was okay about it in the end. [What did you say to your boss about the mistake?]\n\nIt was my mistake: I had the information and I didn't pass it on.\n\nSince then, we've changed how we do it. The opening hours are now in the same sheet as the deliveries, and it turns red when they don't match. [Was the sheet your idea, and did you set it up yourself?] [Has it caught a problem since then, or has a delivery been missed again?]\""
+ },
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 1,
+  "text": "In November, two of our stores had different hours for the holiday, and I forgot to tell the trucking company. That was my mistake. [What was your job there, and was telling the truckers your responsibility?]\n\nOn a Sunday morning, the truck was standing outside one of the stores and there was nobody to open. The store manager called me at 7. I drove over and opened it myself, which took 40 minutes. [Was 40 minutes the drive, or the total time the truck waited?]\n\nThe delivery to the other store had to be done again on Monday. That meant a second trip, which cost about 400 dollars. My boss wasn't happy, but it was okay in the end. [What did you tell your boss, and what did they say?]\n\nNow the opening hours are in the same sheet as the deliveries, and it turns red when they don't fit. [Did you set this up yourself, or did someone else?] [Has it caught a problem since then, or has the same mistake happened again?]"
+ },
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 2,
+  "text": "In November, two of our stores had different opening hours for the holiday, and I forgot to tell the trucking company. That was my mistake. [What is your job title, and was passing on the hours your responsibility?]\n\nOn a Sunday morning, the truck was standing outside one of the stores and there was nobody there to open. The store manager called me at 7. I drove over and opened the store myself, which took 40 minutes. [Was 40 minutes the drive, or how long the truck waited in total?]\n\nWe couldn't fix the other store the same day. That delivery had to be done again on Monday, and the second trip cost about 400 dollars. My boss wasn't happy about it, but it was okay in the end. [How did your boss find out: did you tell them yourself?]\n\nSince then, we've changed how we do it. The opening hours are now in the same sheet as the deliveries, and if they don't fit together, it turns red. [Who had the idea and set it up: you, or someone else?] [Has it caught a problem since then?]\n\nWhat I took from it is [what did you learn from this, in your own words?]."
+ },
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 3,
+  "text": "In November, two of our stores had different opening hours for the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nOn a Sunday morning, the truck was standing outside one of the stores and there was nobody there to open it. The store manager called me at 7, so I drove over and opened it myself. [Was 40 minutes the drive, or the whole time until the store was open?]\n\nWe couldn't fix the other store the same day. We had to do that delivery again on Monday, and the second trip cost about 400 dollars. My boss wasn't happy, but it was okay in the end. [Did you tell your boss yourself, and what did you say?]\n\nAfter that, we changed how we keep track of it. [Was the change your idea, and did you set it up yourself?] Before, the opening hours and the deliveries weren't in the same place. Now they're in one sheet, and it turns red when a delivery doesn't fit the opening hours. [Has it caught a problem since then, or have you had any missed deliveries?]"
+ },
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 4,
+  "text": "In November, two of our stores had different opening hours for the holiday, and I forgot to tell the trucking company. That was my mistake. [What was your job there, and was passing on the hours your responsibility?]\n\nOn a Sunday morning, a truck was standing outside one of the stores, and there was nobody there to open up. The store manager called me at 7. I drove over and opened the store myself. [Was the 40 minutes the drive, or how long the truck waited in total?]\n\nThe delivery to the other store had to be done again on Monday. That meant a second trip, which cost about 400 dollars. My boss wasn't happy about it, but we were okay afterwards. [Is that what you meant by \"ok\"? And did you tell your boss yourself?]\n\nNow the opening hours are in the same sheet as the deliveries, and it turns red when the two don't match. [Did you set that up yourself, or was it someone else's idea?] [Has it caught a problem since then?]"
+ },
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 5,
+  "text": "In November, two of our stores had different hours because of the holiday, and I forgot to tell the trucking company. I was working as [what was your job title, and at which company?] at the time, and passing that on was my job. [Is that right, was it your job?]\n\nSo on a Sunday morning, a truck was standing outside one of the stores and there was nobody there to open. The store manager called me at 7. I drove over and opened the store myself, which took 40 minutes. [Was 40 minutes the drive, or how long the truck waited in total?]\n\nThe other store we couldn't fix that day. We had to do that delivery again on Monday, and the second trip cost us about 400 dollars. My boss wasn't happy about it, but we got past it. [Did you tell your boss yourself, and what did you say?]\n\nAfter that, we changed how we plan deliveries. [Was the change your idea, and did you build it yourself?] The opening hours are now in the same sheet as the deliveries, and if a delivery doesn't fit the store's hours, it turns red. [Has a delivery come at the wrong time since then, or has the sheet caught one?]"
+ },
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 6,
+  "text": "In November, two of our stores had different opening hours for the holiday, and I forgot to tell the trucking company. That was my job as [what was your role?], and I missed it.\n\nSo on a Sunday morning, a truck was standing outside one of the stores and there was nobody there to open. The store manager called me at 7. I drove over and opened the store myself, which took 40 minutes [was that the drive, or the whole time until the store was open?].\n\nThe delivery to the other store had to be done again on Monday. That meant a second trip, which cost about 400 dollars. My boss wasn't happy about it, but we were okay. [Did you tell your boss yourself, and what did you say?]\n\nSince then, we've changed how we do it. The opening hours are now in the same sheet as the deliveries, and it turns red when they don't match. [Was the sheet your idea, and did you set it up yourself?] [Has it caught a mismatch since then, or has this happened again?]"
+ },
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 7,
+  "text": "In November, two of our stores had different opening hours for the holiday, and I forgot to tell the trucking company. [What was your job there, and was telling them your responsibility?]\n\nOn a Sunday morning, the truck was standing outside one of the stores and nobody was there to open. The store manager called me at 7. I drove over and opened the store myself, which took 40 minutes. [Is 40 minutes the drive, or how long the truck waited in total?]\n\nThe delivery to the other store had to be done again on Monday. That meant a second trip, and it cost us about 400 dollars. My boss wasn't happy about it, but it was okay in the end. [What did you say to your boss, or what did your boss say to you?]\n\nNow the opening hours are in the same sheet as the deliveries, and it turns red when they don't match. [Did you set this up yourself, or was it your idea?] [Has it caught a problem since then?]\n\n[What did you personally learn from this? They will probably ask.]"
+ },
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 8,
+  "text": "In November, I was working as [What was your job title, and at what company?]. Two of our stores had different opening hours for the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nOn a Sunday morning, the truck was standing outside one of the stores and there was nobody there to open. The store manager called me at 7. I drove over, which took 40 minutes [Was 40 minutes the drive, or how long the truck waited?], and opened the store myself.\n\nThe delivery to the other store had to be done again on Monday. That meant a second trip, which cost about 400 dollars. My boss wasn't happy, but he or she was okay with it in the end [Is your boss a he or a she, and what did they say to you?].\n\nNow the opening hours are in the same sheet as the deliveries, and it turns red when the two don't match. [Did you set that up yourself, or did someone else?] [Has it caught a problem since then, or has a delivery been missed again?]"
+ },
+ {
+  "kind": "dump",
+  "name": "only",
+  "n": 9,
+  "text": "In November, I was working as [what was your job title, and what kind of stores were these?]. Two of our stores had different opening hours for the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nOn a Sunday morning, the truck was standing outside one of the stores, and nobody was there to open. The store manager called me at 7. I drove over and opened it myself, which took 40 minutes [was that just the drive, or everything until the store was open?].\n\nThe other store's delivery had to be done again on Monday. That meant a second trip, which cost us about 400 dollars. My boss wasn't happy, but was okay about it [what did you tell your boss, and what did they say?].\n\nNow the opening hours are in the same sheet as the deliveries, and it turns red when the two don't fit. [Was this your idea, and did you set it up yourself?] [Has it caught a problem since then?]"
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 0,
+  "text": "\"Last November, two of our stores had different opening hours because of the holiday, and I forgot to tell our trucking company. That was my mistake.\n\nOn a Sunday morning, a truck was standing in front of one of the stores and nobody was there to open. The store manager called me at seven. I got in my car, drove 40 minutes, and opened the store myself so the delivery could go through. The other store we couldn't save that day. We had to deliver again on Monday, and that second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nAfterwards I asked myself how this could happen, and the answer was simple: the opening hours were in one place, the deliveries were in another, and it all depended on me remembering. So I changed that. Now the opening hours are in the same sheet as the deliveries, and if a delivery doesn't fit the hours, it turns red. You see the problem before the truck leaves.\n\nWhat I learned is that when something important depends on one person's memory, sooner or later it goes wrong. So now I try to build the check into the process.\""
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 1,
+  "text": "\"Last November, two of our stores had different opening hours because of the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nOn Sunday morning at seven, one of the store managers called me. The truck was standing outside and there was nobody there to open. I got in my car, drove 40 minutes, and opened the store myself, so that delivery still went through. The other store we couldn't save that day. We had to send the truck again on Monday, and that second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nAfterwards I asked myself how it could happen, and the answer was simple: the opening hours were in one place, the deliveries were in another, and it all depended on me remembering to compare them. So now the opening hours are in the same sheet as the deliveries, and if a delivery doesn't fit the hours, it turns red.\n\nWhat I learned is that being careful isn't enough. If something important depends on one person remembering it, sooner or later it goes wrong. So now I try to build the check into the process.\""
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 2,
+  "text": "In November, two of our stores had different opening hours because of the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nOn Sunday morning at 7, one of the store managers called me. The truck was standing outside, and nobody was there to open. So I got in my car, drove over, and opened the store myself. That took 40 minutes, but the delivery got in. The other store we couldn't save that day. We had to deliver again on Monday, and the second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nAfterwards, I looked at why it happened. The opening hours and the delivery schedule weren't in the same place, so it all depended on somebody remembering. Now they're in the same sheet, and if a delivery doesn't fit the opening hours, it turns red. You see the problem before the truck leaves, not when it's already at the door.\n\nWhat I learned is that \"I'll remember it\" is not a system. If something is important, I build in a check for it."
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 3,
+  "text": "In November, two of our stores had different opening hours because of the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nOn a Sunday morning, the truck was standing in front of one of the stores, and there was nobody there to open. The store manager called me at 7. I drove over and opened the store myself, which took about 40 minutes, so that delivery still got done.\n\nThe other store we couldn't save that day. We had to deliver again on Monday, and the second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nAfterwards, I looked at why it happened. The problem was that the opening hours and the delivery plan weren't in the same place, so it all depended on me remembering. Now the opening hours are in the same sheet as the deliveries, and if a delivery doesn't fit the hours, it turns red. That way we can see the problem before the truck leaves.\n\nWhat I learned is that \"I'll remember it\" is not a system. If something is important, there has to be a check for it, especially around holidays, when things are different from normal."
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 4,
+  "text": "Last November, two of our stores had different opening hours for the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nOn Sunday morning, a truck was standing outside one of the stores with nobody there to open. The store manager called me at seven. I drove over, which took about 40 minutes, and opened the store myself so the delivery could go ahead. The other store we couldn't save that day. We had to deliver again on Monday, and that second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nAfterwards, I asked myself how this could happen, and the answer was simple: it all depended on me remembering to pass the information on. So we changed that. Now the opening hours are in the same sheet as the deliveries, and if a delivery doesn't fit the opening hours, it turns red. You see the problem while you're planning, not when the truck is already at the door.\n\nWhat I learned is that when something important depends on one person's memory, sooner or later it goes wrong. So now I try to build the check into the process."
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 5,
+  "text": "\"Last November, two of our stores had different opening hours because of the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nSo on a Sunday morning, a truck was standing in front of one of the stores and nobody was there to open. The store manager called me at seven. I got in my car, drove 40 minutes, and opened the store myself, so that delivery still got done. The other store we couldn't save that day. We had to send the truck again on Monday, and that second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nAfterwards I asked myself how this could happen, and the answer was simple: the opening hours were in one place, the deliveries were in another, and the only thing connecting them was my memory. So I changed that. Now the opening hours are in the same sheet as the deliveries, and if a delivery doesn't fit the hours, it turns red.\n\nWhat I learned is that if something important depends on one person remembering it, sooner or later it will go wrong. So now I try to build the check into the process.\""
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 6,
+  "text": "In November, two of our stores had different opening hours because of the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nOn a Sunday morning, the truck was standing in front of one of the stores, and nobody was there to open. The store manager called me at 7. I drove over and opened it myself, which took about 40 minutes. The other store's delivery had to be done again on Monday, and that second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nWhat I learned is that something like this can't depend on me remembering it. The opening hours and the deliveries weren't in the same place, so nothing warned me when they didn't match. Now the opening hours are in the same sheet as the deliveries, and if a delivery doesn't fit the hours, it turns red. That way, we can see the problem before the truck is on the road."
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 7,
+  "text": "\"In November, two of our stores had different opening hours because of the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nSo on a Sunday morning, the truck was standing outside one of the stores and there was nobody there to open. The store manager called me at seven. I got in the car, drove over, and opened the store myself, which took about 40 minutes. The delivery to the other store had to be done again on Monday, and that second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nAfterwards, I looked at why it had happened. The information was there, but passing it on depended on me remembering it. So now the opening hours are in the same sheet as the deliveries, and if a delivery doesn't fit the opening hours, it turns red. That way, we can see the problem before the truck leaves.\n\nWhat I learned is that if something important depends on one person remembering it, sooner or later it will go wrong. So now I try to build the check into the process.\""
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 8,
+  "text": "In November, two of our stores had different opening hours because of the holiday, and I forgot to tell the trucking company. That was my mistake.\n\nSo on a Sunday morning, a truck was standing in front of one of the stores, and nobody was there to open. The store manager called me at seven. I got in my car, drove over, and opened the store myself, which took about 40 minutes. The delivery to the other store had to be done again on Monday, and that second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nAfterwards, I looked at why it happened. The opening hours and the deliveries weren't in the same place, so it all depended on me remembering to pass on the change. Now they're in the same sheet, and if a delivery doesn't fit the opening hours, it turns red, so we can see the problem before the truck leaves.\n\nWhat I learned is that for something this important, it's not enough to tell myself I'll remember next time. I need a system that catches the mistake, even when I miss it."
+ },
+ {
+  "kind": "dump",
+  "name": "plain",
+  "n": 9,
+  "text": "In November, two of our stores had different opening hours because of the holiday, and I forgot to tell our trucking company. That was my mistake.\n\nOn Sunday morning at 7, one of the store managers called me. The truck was standing outside the store, and nobody was there to open. So I got in my car, drove over, and opened the store myself. That took 40 minutes, but the delivery got done that day.\n\nThe other store we couldn't save. We had to deliver again on Monday, and that second trip cost us about 400 dollars. My boss wasn't happy, and I understood why.\n\nAfterwards, I asked myself how this could happen. The problem was that the opening hours and the deliveries weren't in the same place, so it all depended on me remembering. Now they're in the same sheet, and if a delivery doesn't fit the opening hours, it turns red. That way we can see the problem before the truck leaves.\n\nWhat I learned is that if something is important, I shouldn't rely on my memory. I should build a check that catches the mistake early."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 0,
+  "text": "When I was a shift lead at the campus bookstore, we were missing about six shifts a month, and I was slow to fix the real cause. Our shift plan was on paper, and I treated each missed shift as a one-time problem. I would find cover, get through the day, and move on. [Add one real example here: a day a shift was missed and what it meant for the team.]\n\nThat was my failure. As shift lead, I was responsible for making sure we were covered, and I was reacting to the same problem again and again instead of asking why it kept happening.\n\nOnce I looked at it as a pattern, the weak point was the paper plan itself. I moved it to a shared sheet that everyone could check, and missed shifts went from six a month to one.\n\nWhat I took from it is that when a problem repeats, a quick fix isn't enough, and I need to look at the process early. I brought that to my internship at Riverbend Credit Union. The weekly cash report took four hours, and instead of accepting that, I reworked how it was prepared and got it down to one. I still wish I had fixed the shift plan sooner, but it changed how I work."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 1,
+  "text": "When I was a shift lead at the campus bookstore, we were missing about six shifts a month, and I was too slow to fix the real cause. The shift plan was on paper, and I treated each missed shift as a one-off problem: find cover, get through the day, move on. That was my failure. I was solving the same problem again and again instead of asking why it kept happening, and the people who did show up had to carry the extra work.\n\nOnce I looked at it as a pattern, the weak point was the paper plan itself. I moved the schedule to a shared sheet, so everyone could see the current version. Missed shifts went from six a month to one. I was glad it worked, but it was a simple fix, and I should have made it sooner.\n\nWhat I took from it is that if I handle the same problem twice, I stop and look at the process behind it. I used that last summer as a finance intern at Riverbend Credit Union. The weekly cash report took four hours, and instead of just accepting that, I looked at how it was put together and cut it to one hour. I still care about fixing today's problem, but now I also ask what would keep it from coming back."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 2,
+  "text": "When I was a shift lead at the campus bookstore, we were missing about six shifts a month, and I let that go on longer than I should have. The shift plan was on paper, and making sure shifts were covered was part of my job. I dealt with each missed shift as it came up instead of asking why it kept happening. That was my failure, and the people who did show up paid for it, because they had to cover the gaps.\n\nAfter [number] weeks, I stopped patching and looked at the plan itself. With a single paper copy, it was too easy for someone to miss a change or misremember a shift. I moved the plan to a shared sheet that everyone could check at any time, and missed shifts went from six a month to one.\n\nWhat I took from it is that when the same problem happens twice, I should look at the process, not just fix that one case. I used that in my finance internship at Riverbend Credit Union last year. Instead of relying on someone to spot invoices that had been paid twice, I built an Excel model to find them, and it caught $14,000 in its first month. I still wish I had fixed the shift plan sooner, but it changed how I work."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 3,
+  "text": "When I was a shift lead at the campus bookstore, we were missing about six shifts a month, and I was too slow to fix it. The schedule was on paper, and I treated each missed shift as a one-off: I found cover, got through the day, and moved on. That went on for [number of weeks or months] before I stepped back and looked at the pattern.\n\nThat was my failure. Keeping shifts covered was part of my job, and I was solving the same problem again and again instead of asking why it kept happening. The rest of the team paid for it, because they had to pick up the slack.\n\nOnce I saw that the paper plan itself was the problem, I moved it to a shared sheet that everyone could check. Missed shifts went from six a month to one.\n\nWhat I took from it is that when a problem shows up a second time, I should look at the process, not just the incident. I used that in my internship at Riverbend Credit Union. The weekly cash report took four hours, and instead of accepting that, I reworked how it was prepared and got it down to one. I still make mistakes, but I'm much quicker now to ask whether I'm fixing the cause or just the symptom."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 4,
+  "text": "When I was a shift lead at the campus bookstore, we were missing about six shifts a month. Making sure shifts were covered was part of my job, so I count that as my failure.\n\nThe schedule was on paper, and that was the weak point. A paper plan only works if everyone sees the latest version, and I was relying on a system that made shifts easy to miss.\n\nSo I moved the plan to a shared sheet that everyone could check. Missed shifts dropped from six a month to one.\n\nWhat I took from it is that when the same mistake keeps happening, I should look at the process before I look at the people. I used that at Riverbend Credit Union last summer, where I built an Excel model to catch invoices that had been paid twice. It found $14,000 in its first month. Now, when I see a problem repeat, I treat it as a sign that the system needs fixing, and I try to act on it early."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 5,
+  "text": "When I was a shift lead at the campus bookstore, we were missing about six shifts a month, and for too long I failed to fix it. The schedule was on paper, and I treated each missed shift as a one-off. I'd find someone to cover, get through the day, and move on. [Add one specific moment here: a shift that went uncovered, and what it meant for the team or customers.]\n\nThat was when I realized I'd been solving the wrong problem. I had been treating it as a people issue, when the real issue was the system. With a paper plan, it was too easy for someone to miss a change or misremember a shift. As the lead, it was my job to see that pattern, and I should have caught it sooner.\n\nSo I moved the plan to a shared sheet that everyone could check at any time. Missed shifts went from six a month to one.\n\nWhat I took from it is that when the same problem happens twice, I stop patching it and look for the cause. I used that approach last summer in my finance internship at Riverbend Credit Union. The weekly cash report took four hours, and instead of accepting that, I reworked how it was prepared and got it down to one. I still make mistakes, but I'm much quicker now to ask whether I'm fixing the problem or just the symptom."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 6,
+  "text": "When I was a shift lead at the campus bookstore, we were missing about six shifts a month, and I was slow to fix it. The shift plan was on paper, and I treated each missed shift as a one-off. I focused on getting through the day when I should have been asking why it kept happening. That was my failure: part of my job was making sure we had the people we needed, and the rest of the team had to pick up the slack when we didn't.\n\nWhen I finally looked at it as a pattern, I saw that the problem was the system more than the people. A paper plan is easy to misread and hard to keep up to date. So I moved the plan to a shared sheet that everyone could check at any time. Missed shifts went from six a month to one.\n\nI was glad it worked, but it was a simple fix, and I could have made it much sooner. What I took from it is that when the same problem comes up more than once, I should stop patching it and look for the cause.\n\nI used that lesson in my internship at Riverbend Credit Union. The weekly cash report took four hours to prepare, and instead of accepting that, I looked at where the time was going and cut it to one hour. I still make mistakes, but I'm much quicker now to ask whether a problem is a one-off or a pattern."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 7,
+  "text": "When I was a shift lead at the campus bookstore, we were having about six missed shifts a month. Making sure shifts were covered was part of my job, so I count that as my failure. Every missed shift meant the people who did show up had to carry extra work, and in our busiest weeks we saw about 900 customers a day.\n\nThe shift plan was on paper, and that was the weak point. A paper plan is only useful if you're standing in front of it, and it's easy to miss a change. I should have treated six missed shifts a month as a problem with the system, not as a string of one-off mistakes.\n\nSo I moved the plan to a shared sheet that everyone could check from anywhere. Missed shifts went from six a month to one.\n\nWhat I took from it is that when the same mistake keeps happening, I need to look at the process first and fix it early. I used that thinking in my internship at Riverbend Credit Union. The weekly cash report took four hours to prepare, and instead of accepting that, I reworked the process and got it down to one. I'm still not going to get everything right the first time, but I'm much quicker now to ask why something keeps going wrong and to take responsibility for fixing it."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 8,
+  "text": "When I was a shift lead at the campus bookstore, we were missing about six shifts a month. Making sure shifts were covered was part of my job, so I count that as my failure.\n\nMy mistake was treating each missed shift as a one-off. Someone wouldn't show up, I'd focus on getting through that day, and then I'd move on. I should have asked much sooner why it kept happening. In the meantime, the people who did show up had to carry the extra work.\n\nWhen I finally looked at the pattern, the problem was less about the people than the system. Our shift plan was on paper, so it was hard for everyone to see the current version. I moved it to a shared sheet that the whole team could check at any time, and missed shifts went from six a month to one.\n\nI was glad it worked, but the fix was simple, and I could have made it earlier. What I learned is that when a problem happens twice, I should stop patching it and look for the cause.\n\nI took that into my internship at Riverbend Credit Union. The weekly cash report took four hours to prepare, and instead of accepting that, I looked at where the time was going and got it down to one hour. I still make mistakes, but I'm much quicker now to ask whether a problem is really a process issue."
+ },
+ {
+  "kind": "people",
+  "name": "finance/failure",
+  "n": 9,
+  "text": "When I was a shift lead at the campus bookstore in Columbus, we were missing about six shifts a month. Coverage was part of my job, so I count that as my failure.\n\nThe shift plan was on paper, and I let us keep using it for longer than I should have. Each missed shift got handled as a one-off problem: find cover, get through the day, move on. But six a month isn't bad luck, it's a pattern, and I was slow to treat it as one. The people who did show up paid for that, because they had to carry the extra work.\n\nOnce I looked at it as a problem with the system, the fix was simple. I moved the plan to a shared sheet, so everyone could see the current schedule in one place. Missed shifts went from six a month to one.\n\nWhat stayed with me is that the fix wasn't hard, and I could have made it much sooner. Now, when the same problem comes up more than once, I stop patching it and look for the cause. I took that into my internship at Riverbend Credit Union. The weekly cash report took four hours to prepare, and instead of accepting that, I reworked the process and got it down to one hour.\n\nI still make mistakes, but I'm much quicker now to ask whether a problem is a one-off or a sign that something needs to change."
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 0,
+  "text": "My greatest weakness is that I tend to take on too much myself instead of delegating or asking for input early. When I see a process that isn't working, my instinct is to sit down and fix it on my own.\n\nThat has often served me well. At Riverbend Credit Union, I built an Excel model that caught $14,000 in duplicate invoices in its first month, and I cut a weekly cash report from four hours to one. But working that way has a cost: if I go too far on my own, I can miss something a colleague would have spotted right away, or build something only I know how to use.\n\nBeing a shift lead at the campus bookstore pushed me to work on this. In our two busiest weeks, we had about 900 customers a day and I was leading four people, so I couldn't do everything myself. I had to trust the team and be clear about who owned what.\n\nNow, when I start a project, I try to share a rough version early, ask the people who will use it what they need, and decide up front what I should hand off. It still doesn't come naturally to me every time, but I catch it much sooner than I used to, and my work is better for it."
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 1,
+  "text": "My greatest weakness is that I tend to include too much detail when I present my work. I enjoy digging into data, so my instinct is to show every step of the analysis, when most people need the conclusion first.\n\nI had to work on that last summer as a finance intern at Riverbend Credit Union, where I presented three months of loan data to the branch team in 15 minutes. With that much data and that little time, I couldn't cover everything, so I had to focus on what the team would find most useful.\n\nNow, before I present or send a report, I write down the one or two things my audience needs to know and lead with those. The supporting detail goes at the end, in case someone asks. I still have to be deliberate about it, but it's making my work clearer and more useful to the people who rely on it."
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 2,
+  "text": "My greatest weakness is that I tend to build things on my own for too long before I ask for input. When I see a slow or messy process, my instinct is to dive in and fix it myself. That has helped me, but it also means I can spend time polishing something before I've checked that it's what people need.\n\nI noticed this in my internship at Riverbend Credit Union, where I built an Excel model to catch invoices that had been paid twice and reworked the weekly cash report. Both turned out well, with the model finding $14,000 in its first month, but I learned that the people who use the work every day often know things I can't see in the data.\n\nSo now I try to show a rough version early, ask what's missing, and agree on what \"done\" looks like before I refine it. It still takes some discipline, because I like to hand over finished work, but I'm getting better at it, and it's a habit I'd bring to this role from the first week."
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 3,
+  "text": "My greatest weakness is that I tend to take on too much of a problem myself. When I see a process that isn't working, my instinct is to go off and fix it alone rather than bring other people in early.\n\nThat instinct has helped me at times. As a finance intern at Riverbend Credit Union, I built an Excel model that caught $14,000 in duplicate invoice payments in its first month. But working solo has a cost: people can be slower to trust something they didn't help shape, and I can miss things that they would have spotted right away.\n\nBeing a shift lead at the campus bookstore showed me the limits of that approach. In our busiest weeks, we had about 900 customers a day and a team of four, so there was no way I could do everything myself. I had to hand out the work clearly and trust people to do it.\n\nI'm still working on it, but I now have a few habits that help. Before I start building something, I ask the people who will use it what they need. I share a rough version early instead of waiting until it's polished. And when I'm leading, I ask myself which tasks really need to be mine and hand off the rest."
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 4,
+  "text": "My greatest weakness is that I tend to take on too much myself instead of delegating early. When I see a problem, my instinct is to jump in and fix it on my own.\n\nI noticed this as a shift lead at the campus bookstore. During the busiest weeks of the year, we had about 900 customers a day, and I was leading four people. My first instinct was to cover every gap myself, but that isn't the best way to lead a team, because it can leave me stretched thin while other people are ready to help.\n\nSo I've been working on it in two ways. First, I try to assign clear responsibilities at the start, before things get hectic. Second, I set up systems that don't depend on me. For example, I moved our shift plan from paper to a shared sheet so everyone could see it, and missed shifts dropped from six a month to one.\n\nI still have to remind myself to ask, \"Does this need to be me?\" But I've seen that sharing information and responsibility gets better results than trying to carry everything on my own."
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 5,
+  "text": "My greatest weakness is that I tend to give people more detail than they need. I enjoy digging into data, so my first instinct is to show all the work behind an answer instead of leading with the answer itself.\n\nI had to face that last summer as a finance intern at Riverbend Credit Union, when I presented three months of loan data to the branch team in 15 minutes. There was no way to cover everything, and the team didn't need everything. They needed to know what the numbers meant for them.\n\nNow, before I build a report or a presentation, I write down the one or two things my audience needs to take away. I put those first and keep the supporting detail in reserve in case someone asks. I still have to be deliberate about it, especially when I'm excited about an analysis, but it has made my work clearer and more useful to the people relying on it."
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 6,
+  "text": "My greatest weakness is that when I see a problem, I tend to start building a fix on my own before I ask enough questions. I like solving things in Excel, so my instinct is to open a spreadsheet and get going. The risk is that I build something that makes sense to me but misses what the people using it need.\n\nI've learned how much that matters from work that other people had to rely on. As a shift lead at my campus bookstore, I moved our shift plan from paper to a shared sheet, and it only worked if the whole team used it. At Riverbend Credit Union, I prepared a weekly cash report for two managers, so it had to answer their questions, not just mine.\n\nNow, before I build anything, I make myself ask three things: who will use this, what decision will it help them make, and what does a good result look like? Then I share a rough version early instead of waiting until it's polished. I still have to be deliberate about it, but it helps me catch wrong assumptions while they're still easy to fix."
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 7,
+  "text": "\"My greatest weakness is that I tend to take on too much of a problem myself before I bring other people in. When I see a process that could work better, my instinct is to go fix it on my own.\n\nThat has often served me well. At Riverbend Credit Union, for example, I built an Excel model that caught $14,000 in duplicate invoice payments in its first month. But working that way can mean I get feedback later than I should, and other people know less about how something works than they need to.\n\nSo I've been changing how I work. I try to share a rough version early instead of waiting until it's polished, and I ask the people who will use it what they need before I get too far in. I also set myself a limit: if I'm stuck and not making real progress, I ask someone instead of continuing to push alone.\n\nBeing a shift lead at the campus bookstore helped with this too. With about 900 customers a day in our busiest weeks, I couldn't do everything myself, so I had to rely on my team of four. I still have to be deliberate about it, but I've seen that the work turns out better when I bring people in early.\""
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 8,
+  "text": "My greatest weakness is that I tend to take on too much myself instead of delegating or asking for help early. When I see a process that could work better, my instinct is to jump in and fix it on my own. That has served me well on projects like the Excel model I built at Riverbend Credit Union to catch duplicate invoices, but it doesn't work when you're responsible for a team.\n\nI had to face that as a shift lead at the campus bookstore. In the two busiest weeks of the year, we had about 900 customers a day and I was leading four people. There was no way I could cover everything myself, so I had to give people clear responsibilities and trust them to deliver. I also moved our shift plan from paper to a shared sheet, so everyone could see who was covering what without going through me. Missed shifts dropped from six a month to one, and it showed me that a team works better when information and ownership are shared.\n\nI still have to work at it. Now, when I start a project, I ask myself early on what someone else could own and where a quick question would save time. I'm better at it than I was, and it's something I want to keep building on in this role."
+ },
+ {
+  "kind": "people",
+  "name": "finance/weakness",
+  "n": 9,
+  "text": "My greatest weakness is that when I see a problem, I tend to jump in and fix it myself before I bring other people in. I like building things, like the Excel model I made at Riverbend Credit Union to catch invoices that had been paid twice. But working that way can mean I ask for input later than I should, and a tool only I fully understand isn't much help to a team.\n\nLeading shifts at the campus bookstore showed me the value of the opposite approach. When I moved our shift plan from paper to a shared sheet, it worked because everyone could see it and use it. Missed shifts dropped from six a month to one.\n\nSo now I try to do two things early in a project: ask the people who will use the work what they need, and show them a rough version before I polish it. I still have to remind myself to do it, but it makes my work better."
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 0,
+  "text": "In college I built a project called Trail Weather, which told hikers when a trail would be dry, based on 10 years of rain data. In its first summer, it was wrong on 1 day in 9.\n\nYou could call that 89 percent right, but I count it as a failure. If you plan your day around a tool that says the trail is dry and you show up to mud, the average doesn't help you. The app gave people an answer to rely on, and I hadn't thought hard enough about what happened to them when that answer was wrong. That was my responsibility, because I built it and I decided what it told people.\n\nWhat I took from it is to ask early on, \"How will this be wrong, and who pays for it when it is?\" That has changed how I work. When I moved 40 nightly jobs to AWS during my internship, I did them one at a time, so that a problem would affect one job and not all of them. We didn't lose a single run. And in my current job at Bluebonnet Freight, every tenth label was printing twice. I traced it to a retry that didn't carry an id, and I also wrote a test that catches it now, so we don't have to rely on someone noticing it again.\n\nIf I built Trail Weather again, I'd show how confident each prediction was instead of just giving an answer, and I'd decide what error rate was acceptable before anyone used it, not after a summer of finding out."
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 1,
+  "text": "In college I built a project called Trail Weather, which told hikers when a trail would be dry. I used Python and 10 years of rain data, and I was proud of it. Then its first summer came, and it was wrong on 1 day in 9.\n\nThat might sound decent for a student project, but I count it as a failure. If you check the app, drive out, and find mud, it doesn't help you that it was right the other eight days. The app gave people a plain answer, and that answer was less certain than it sounded. That was on me. I had put my effort into making a prediction and not enough into what happens to the person when the prediction is wrong.\n\nWhat I took from it is to ask early, \"How will this fail, and who pays for it?\" You can see that in my work since. When I moved 40 nightly jobs to AWS during my internship, I moved them one at a time, so a problem would only touch one job, and we didn't lose a run. At Bluebonnet Freight, every tenth shipping label was printing twice. I traced it to a retry that had no id, and I also wrote a test that catches it now, so it can't quietly come back.\n\nIf I built Trail Weather again, I'd show how confident each forecast is, and I'd say \"not sure\" on the close calls. I still like that project, but the 1 day in 9 taught me more than the other eight."
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 2,
+  "text": "In college I built a project called Trail Weather, which told hikers when a trail would be dry, based on 10 years of rain data. In its first summer, it was wrong on 1 day in 9.\n\nThat may not sound terrible, but think about it from the hiker's side. Someone plans a day around your answer, drives out, and finds mud. If you hike most weekends, you'd run into that a couple of times in a summer, and after that you'd stop trusting the app.\n\nThe mistake I own is that I treated the project as finished when I stopped building it in April, before it had been through a single summer of real use. The app also gave people a plain answer, when what I really had was a good estimate. I should have shown how sure it was, and planned time to keep improving it once real results came in.\n\nWhat I took from that is that shipping is when you start finding out whether something works. You can see that in how I've worked since. When I moved 40 nightly jobs to AWS during my internship, I moved them one at a time instead of all at once, and we didn't lose a run. At Bluebonnet Freight, every tenth label was printing twice. I traced it to a retry that had no id, and then I wrote a test that catches it, so we'd know if it ever came back.\n\nSo now, before I call something done, I ask two questions: how will we know if it's wrong, and what happens to the person relying on it when it is?"
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 3,
+  "text": "The one I think about most is Trail Weather, a project I built in college. It told hikers when a trail would be dry, based on 10 years of rain data. In its first summer, it was wrong on 1 day in 9.\n\nOn paper, that's almost 90 percent right, and it would be easy to call that a success. But the whole point of the tool was that you could trust it before you drove out to a trail. If you hike most weekends, 1 day in 9 means it lets you down a few times a season, and after that you stop checking it. So by the standard that mattered, it fell short.\n\nThe mistake I take from it is that I leaned on history to answer a question about one particular day. Ten years of data tells you what usually happens, but the person at the trailhead cares about today. If I built it again, I'd decide up front how often it could be wrong and still be useful, and I'd show people how confident each prediction was.\n\nIt changed how I look at errors that seem small. At Bluebonnet Freight, where I work now, every tenth label was printing twice. You could look at that and say nine out of ten are fine. I traced it to a retry that was going out without an id, and I wrote a test that catches it now. So when I see an error rate today, I ask who is on the other end of it and what it costs them."
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 4,
+  "text": "One that stuck with me is a project I built in college called Trail Weather. It told hikers when a trail would be dry, based on 10 years of rain data. I finished it in the spring, and in its first summer it was wrong about one day in nine.\n\nThat might sound decent for a student project, but if you're the hiker who planned a day around it, \"dry\" and then mud is just a broken promise. The mistake was mine. I gave people a prediction as if it were an answer, when I should have been clear about how sure it was. And I treated the project as finished when I shipped it, when real use was the first true test it had.\n\nWhat I took from it is that shipping isn't the finish line, and that I should plan for being wrong before users find out for me.\n\nYou can see that in how I've worked since. During my internship at Copper Creek, I had to move 40 nightly jobs from an old server to AWS. I moved them one at a time instead of all at once, so any problem would stay small, and we didn't lose a single run. At Bluebonnet Freight, every tenth label was printing twice. I traced it to a retry that had no id, and then I wrote a test that catches it, so we'd hear about it before the people using the labels did.\n\nSo I still get things wrong sometimes, but now I try to make sure that mistakes are small, that they show up early, and that the same one doesn't happen twice."
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 5,
+  "text": "In college I built a project called Trail Weather, which told hikers when a trail would be dry, based on 10 years of rain data. In its first summer, it was wrong on 1 day in 9.\n\nYou could call that almost 90 percent accurate, but I count it as a failure. If you drive out to a trail because my app said it was dry and you find mud, the other eight days don't help you. The app gave a plain answer and didn't tell people how often it could be wrong. That was my mistake: I was focused on getting a prediction out, and not enough on what a wrong one would cost the person relying on it.\n\nIf I built it again, I'd show how confident each forecast was, and I'd decide what error rate was acceptable before anyone used it.\n\nThat lesson has stuck with me. Now I ask early what happens when the software is wrong, and how we'd know. At Bluebonnet Freight, every tenth shipping label was printing twice. I traced it to a retry that had no id, and I also wrote a test that catches it if it ever comes back. I still make mistakes, but I try to make sure we find them before the people using the software do."
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 6,
+  "text": "One that stuck with me is a project from college called Trail Weather. It told hikers when a trail would be dry, based on 10 years of rain data. I finished building it in April 2023, and that summer was its first real test. It was wrong on one day in nine.\n\nYou could call that a decent number for a student project, but I count it as a failure. If you're a hiker who planned your day around it and found mud, it doesn't help you that the other eight days were right. And the timing was my mistake: I had treated the project as finished before it had been through a single summer of real use. Ten years of past data made me more confident than I should have been.\n\nWhat I took from it is that shipping isn't the finish line, and that I need to plan for being wrong before other people depend on my work. You can see that in what I did next. When I moved 40 nightly jobs to AWS during my internship, I moved them one at a time, so any problem would stay small, and we didn't lose a run. At Bluebonnet Freight, when every tenth shipping label was printing twice, I traced it to a retry that had no id, and then I wrote a test that catches it if it ever comes back.\n\nIf I built Trail Weather again, I'd check its predictions against real trail conditions from the first week, and I'd show hikers how confident each prediction was instead of letting them find out on the trail."
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 7,
+  "text": "In college I built a project called Trail Weather, which told hikers when a trail would be dry, based on 10 years of rain data. In its first summer, it was wrong on 1 day in 9.\n\nYou could say that's right almost 90 percent of the time, but I count it as a failure. If you drive out to a trail because my app said it was dry, and you find mud, the other eight days don't help you. The app gave people a plain answer, and I hadn't done enough to find out how often that answer would be wrong before they relied on it.\n\nWhat I took from it is that working code and a right answer are two different things, and that I need to look for the ways something can be wrong before my users find them.\n\nThat has changed how I work. When I moved 40 nightly jobs to AWS during my internship, I did it one at a time instead of all at once, and we didn't lose a run. At Bluebonnet Freight, every tenth label was printing twice. I traced it to a retry that didn't carry an id, and then I wrote a test that catches it if it ever comes back.\n\nIf I built Trail Weather again, I'd test its predictions against past seasons before anyone used it, and I'd show hikers how sure it was instead of just telling them \"dry.\""
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 8,
+  "text": "In college I built a project called Trail Weather, which told hikers when a trail would be dry, based on 10 years of rain data. In its first summer, it was wrong on 1 day in 9.\n\nThat might sound decent for a student project, but I count it as a failure. If you're a hiker, you don't experience an 8-in-9 success rate. You experience the day you drove out to a trail the app said was dry and found mud. And the app gave its answer as a plain yes or no, when what I really had was an estimate from past rainfall. I had put my effort into getting a prediction out of the data, and not enough into what happens to the person using it when the prediction is wrong.\n\nWhat I took from it is to ask early on, \"How will this fail, and who pays for it when it does?\" If I built it again, I'd show how confident each prediction was, and I'd lean toward caution on the close calls, because a wrong \"dry\" costs a hiker much more than a wrong \"wet.\"\n\nI've tried to work that way since. During my internship at Copper Creek, I moved 40 nightly jobs from an old server to AWS, and I did it one at a time so that a problem with one wouldn't take down the rest. We didn't lose a single run. And at Bluebonnet Freight, when every tenth label was printing twice, I traced it to a retry that had no ID, and then wrote a test that catches it now, so the same mistake can't quietly come back.\n\nSo I still expect to get things wrong sometimes. The difference is that now I plan for it before my users find out for me."
+ },
+ {
+  "kind": "people",
+  "name": "junior/failure",
+  "n": 9,
+  "text": "In college I built a project called Trail Weather, which told hikers when a trail would be dry, based on 10 years of rain data. In its first summer, it was wrong on 1 day in 9.\n\nThat might sound decent for a student project, but I count it as a failure. If you check the app, drive out, and find mud, it doesn't help you that it was right the other eight days. The app gave people an answer without telling them how often that answer was wrong, and that was my responsibility. I had put my effort into making a prediction and not enough into what happens to the person when the prediction is bad.\n\nWhat I took from it is that \"it works most of the time\" isn't the finish line. You have to look hard at the times it doesn't.\n\nThat shows up in my work now. At Bluebonnet Freight, every tenth shipping label was printing twice. It would have been easy to live with that, since nine out of ten were fine. I traced it to a retry that was being sent without an ID, so the system couldn't tell it was a repeat. Then I wrote a test that catches it if it ever comes back.\n\nIf I built Trail Weather again, I'd show the error rate right next to the forecast, and I'd dig into the misses before adding anything new."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 0,
+  "text": "My greatest weakness is that I can stay heads-down on a problem too long before I tell anyone where I am. I like tracing things to the root cause, and that often pays off. At Bluebonnet Freight, every tenth shipping label was printing twice, and I kept digging until I found the reason: a retry that was sent without an id. Then I wrote a test that catches it now.\n\nThe downside is that while I'm digging, my team can't see what I know, and someone may already have the missing piece. So I'm working on sharing earlier. When I start an investigation, I set a time limit. If I reach it without an answer, I post a short note with what I've ruled out, what I suspect, and what I'm trying next, and I ask whether anyone has seen it before.\n\nIt still takes some discipline, because my instinct is to wait until I have the full answer. But I've learned that a half-finished finding shared early is often more useful to the team than a perfect one shared late."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 1,
+  "text": "My greatest weakness is that I tend to dig into a problem on my own for too long before I bring other people in. I like getting to the root cause, and sometimes that pays off. At Bluebonnet Freight, every tenth shipping label was printing twice, and I traced it to a retry that was sent without an id, then wrote a test that catches it now. But that same instinct can cost time when a teammate already knows part of the answer.\n\nI've been working on it in two ways. I set a time limit when I start digging, and if I don't have a solid lead by then, I write down what I've tried and ask someone. I also share my plan earlier, before I've written much code, so people can point out what I'm missing. Asking still isn't my first reflex, but I do it much sooner than I used to, and I ask better questions because I've already written down what I know."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 2,
+  "text": "My greatest weakness is that I tend to dig into a problem on my own for too long before I bring anyone else in. I like finding the root cause. At Bluebonnet Freight, every tenth label was printing twice, and that's exactly the kind of puzzle that pulls me in. It turned out to be a retry without an id, and I wrote a test that catches it now. That persistence helps me, but the downside is that I can go quiet while I'm working, and a teammate might already know something that would save me time.\n\nSo I'm working on speaking up earlier. When I start on something unclear, I set a time limit. If I'm still stuck when it runs out, I write down what I've tried and what I think is happening, and I ask someone. Often just writing it down shows me what I missed, and if it doesn't, the other person has a clear place to start.\n\nIt still doesn't come naturally, which is why I use a time limit instead of trusting myself to notice. But I was a teaching assistant for two years, and I always wanted students to come to me before they'd lost a whole evening to a bug. I'm trying to take that same advice myself."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 3,
+  "text": "My greatest weakness is that I tend to hold on to a problem by myself for too long before I ask for help. I like finding the root cause, and sometimes that pays off. At Bluebonnet, every tenth shipping label was printing twice, and I traced it to a retry that was missing an id, then wrote a test that catches it now. But the same habit can cost me time when someone on the team already knows the answer.\n\nWhat I do now is set a limit before I start digging. If I reach it without real progress, I write down what I've tried and what I've ruled out, and I take that to a teammate. Writing it down sometimes shows me the answer, and when it doesn't, the other person can help much faster because they aren't starting from zero.\n\nI still have to be deliberate about it, because my instinct is to try one more thing. But I ask sooner than I used to, and I've come to see it as part of doing the job well, not as a sign that I couldn't solve it."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 4,
+  "text": "My greatest weakness is that I haven't had much practice designing large systems from scratch. I've been a full-time engineer for about a year and a half, and much of my best work has been making existing things better. At Bluebonnet Freight, for example, I cut a nightly import from 4 hours to 25 minutes, and I tracked down why every tenth label was printing twice. I'm comfortable going into a system, finding what's wrong, and fixing it. I have less experience making the early decisions that a team has to live with for years.\n\nOne way I work on that is through a side project called Room Finder, which shows students which study rooms on campus are free. The design decisions there are mine, and I have to live with them. The library had no interface for its data, so I chose to read the room calendar every five minutes and keep only what changed. About 700 students open it in exam week, so if I make a poor choice, people notice.\n\nIt's a much smaller scale than a big production system, so I know I still have a lot to learn. When I'm facing a bigger design decision, I want to write down the options and trade-offs and get a more experienced engineer to challenge them before I build. That's also part of what I'm looking for in my next role: a chance to take on more design work alongside people who've done it well."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 5,
+  "text": "My greatest weakness is that I hold on to a problem by myself for too long. I like tracking things down, and that can work in my favor. At Bluebonnet Freight, I found out why every tenth shipping label was printing twice: a retry was going out without an id. But the same habit means I can keep digging when a five-minute question to the right person would get me there faster.\n\nI think part of it comes from working on my own projects, where there was nobody else to ask. On a team, though, my being stuck quietly can hold up other people too.\n\nSo now I set myself a limit. If I've gone about an hour without learning anything new, I write down what I've tried and what I think is happening, and I ask someone. Writing it down sometimes gives me the answer, and when it doesn't, the other person has a clear place to start. I still feel the pull to try one more thing first, but I'm getting better at asking early."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 6,
+  "text": "My greatest weakness is that I can stay on a problem by myself for too long before I ask for help. I like finding the real cause of things. At Bluebonnet Freight, every tenth shipping label was printing twice, and I wanted to know exactly why, not just patch it. It turned out to be a retry without an id, and I wrote a test that catches it now. That persistence helps with a bug like that, but the same habit can cost time when a teammate already knows the answer.\n\nSo I now set a limit when I start. If I'm stuck and haven't learned anything new in about an hour, I write down what I've tried and what I think is happening, and I take that to someone who knows the system better. Writing it down sometimes shows me the answer, and when it doesn't, the other person can help me much faster.\n\nI still have to remind myself to do it, because my instinct is to try one more thing. But I'm early in my career, and I know I'll learn faster by asking good questions sooner."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 7,
+  "text": "My greatest weakness is that I have more practice improving systems than designing large ones from scratch. I've been a full-time engineer for about a year and a half, and much of my best work has been finding what's wrong in something that already exists. At Bluebonnet Freight, for example, I cut a nightly import from 4 hours to 25 minutes by reading the files in parallel and adding two missing indexes. I'm comfortable with that kind of problem. I'm less experienced at making the early decisions for a big system, when there's nothing to measure yet and a wrong choice is expensive to undo.\n\nOne way I work on that is by building things where those decisions are mine. I run a project called Room Finder that shows which study rooms on campus are free, and about 700 students open it in exam week. The library had no interface for its data, so I had to decide how to get it, how often to check, and what to store. I settled on reading the calendar every five minutes and keeping only what changed. It's a small system, but I have to live with my own design choices, and that has taught me a lot.\n\nAt work, the next step for me is to take on more design work, and to get my plan in front of a senior engineer before I write much code. That's also part of what I'm looking for in my next role."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 8,
+  "text": "I tend to keep digging into a problem on my own for longer than I should before I ask for help. I like getting to the root cause, and sometimes that pays off. At Bluebonnet Freight, every tenth shipping label was printing twice, and I traced it to a retry that was missing an id, then wrote a test that catches it now. But the same instinct can work against me, because sometimes a teammate who knows the system could point me in the right direction in five minutes.\n\nI'm about a year and a half into my first full-time job, so there's a lot I can learn from the people around me, and I don't want to be stubborn about it. What I'm working on is setting a time limit when I get stuck. If I'm not making real progress by then, I write down what I've tried and what I think is going on, and I take that to someone. It keeps me from going quiet on a problem, and it makes the question easier for the other person to answer. I still have to remind myself to do it, but asking earlier is a habit I'm building on purpose."
+ },
+ {
+  "kind": "people",
+  "name": "junior/weakness",
+  "n": 9,
+  "text": "My greatest weakness is that I can stay on a problem by myself for too long before I bring someone else in. I like tracking things down. At Bluebonnet Freight, I worked out why every tenth shipping label was printing twice. It turned out to be a retry that didn't carry an id, and I wrote the test that catches it now. That persistence helps with a bug like that, but it can also mean I spend hours on something a teammate could have cleared up in five minutes, and nobody knows I'm stuck.\n\nSo now I set a limit. If I've gone about an hour without learning anything new, I write down what I've tried and what I think is going on, and I ask someone. Often, writing it down shows me the answer. When it doesn't, the other person has what they need to help me quickly. I still have to remind myself to do it, especially when I feel close to the answer, but I ask for help much earlier than I used to."
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 0,
+  "text": "One failure that changed how I work came from a side project of mine, Bus Times, an app that shows the next bus for 120 stops in Seattle.\n\nIn my first version, I took the city's data and put it straight on the screen. I assumed that if the data was official, it was right. It wasn't: it comes in late, so the app could tell you a bus was still on its way when it had already gone. For an app with one job, that's a real failure, and it was my mistake. I had checked that my code worked, but I hadn't checked that the answer was true at the bus stop.\n\nI couldn't fix the city's data, so I had to fix what I did with it. The app now looks at the last ten trips of the same bus and uses them to correct each time before it shows it. Today about 900 people open it each week.\n\nWhat I took from it is that code can do exactly what I wrote and still be wrong for the person using it. So now, when I depend on data from somewhere else, I ask early on how fresh it is and how it can be wrong, and I compare it with the real world before I build on it."
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 1,
+  "text": "One that stuck with me came from a side project, Bus Times, an app that shows the next bus for 120 stops in Seattle.\n\nMy mistake was trusting the city's data. I built the first version to take the feed and show it as it came. The code did what I'd written it to do, but the feed runs late, so the times on the screen could be wrong. For an app with one job, telling you when your bus is coming, that's a failure. [Add how you found out: a missed bus, a message from a user, or your own check at a stop.]\n\nIt was my fault, not the city's. I had tested whether my code handled the data correctly, but I'd never tested whether the data matched the street.\n\nTo fix it, I stopped treating the feed as the truth. The app now corrects each time using the last ten trips of the same bus. Today about 900 people open it each week.\n\nWhat I took from it is to check a data source against the real world before I build on it. Now when I work with a feed I don't control, my first questions are how late it can be, how wrong it can be, and what the user sees when that happens. I'd rather ask that on day one than have a user find the answer for me."
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 2,
+  "text": "\"One that stuck with me came from a side project, Bus Times, an app that shows the next bus for 120 stops in Seattle.\n\nI trusted the city's data feed without checking it against real buses. The feed runs late, so the app was giving people wrong times. [Confirm this is how it happened, and add how you found out: a missed bus, a user's message, your own check.] The code did what I'd written it to do, but the app failed at its one job, which is telling you when the bus is coming. That was my mistake: I had tested my code, but not my assumption about the data.\n\nTo fix it, I stopped treating the feed as the truth. The app now corrects each time using the last ten trips of the same bus. About 900 people open it each week now.\n\nWhat I took from it is that passing tests only tell me the code matches my assumptions, not that the assumptions are right. So now, when I depend on data I don't control, I compare it with the real world before I build on it. [Add one short example from Harborline where you did this, if you have one.]\""
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 3,
+  "text": "One that taught me a lot was on a side project of mine, Bus Times, an app that shows the next bus for 120 stops in Seattle.\n\nIn the first version, I took the city's data feed and showed it as it came. I assumed that an official source would be right, and I never stood at a stop to compare it with the actual buses. The data was coming in late, so the app was giving people wrong times. I found out when [how you noticed: a user told you, you missed a bus yourself]. That was my failure. The code did what I'd written it to do, but I hadn't checked the one thing people opened the app for.\n\nTo fix it, I started comparing the predictions with what the buses really did. Now the app corrects each time using the last ten trips of the same bus. About 900 people open it each week.\n\nWhat I took from it is to test my assumptions about the data as well as my code. When I depend on a source I don't control, I now ask early on how it could be wrong, and I check it against the real world before anyone relies on it."
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 4,
+  "text": "One that taught me a lot was on a side project of mine, Bus Times. It shows the next bus for 120 stops in Seattle.\n\nMy mistake was trusting the city's data. I assumed that if the feed said a bus was four minutes away, it was four minutes away. But the data comes in late, so the app was showing people wrong times. I found out when [how you noticed, e.g. \"I missed my own bus using it\"]. That was hard to take, because a bus app has one job, and mine was getting it wrong while looking completely sure of itself.\n\nThe code did what I had written it to do. The failure was that I had never checked the times against real buses before I put it in front of people.\n\nTo fix it, I stopped treating the feed as the truth. The app now corrects each time using the last ten trips of the same bus. About 900 people open it each week now.\n\nWhat I took from it is to test the assumption under the code as well as the code itself. When I depend on data I don't control, I now ask early how it could be late or wrong, and I compare it with the real world before I build on top of it."
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 5,
+  "text": "My clearest one is from Bus Times, a side project of mine that shows the next bus for 120 stops in Seattle.\n\nI trusted the city's data feed. I built the app around it and assumed that if the feed gave a time, the time was right. It wasn't, because the data comes in late. So the app was showing people wrong times, and for a bus app, that's failing at the one thing it's for. I found out when [how you noticed: a missed bus, a message from a user].\n\nThe mistake was mine. I had checked that my code worked, but I hadn't stood at a stop and compared the screen to the street.\n\nTo fix it, I had the app correct each time using the last ten trips of the same bus. About 900 people open it each week now.\n\nWhat I took from it is to check the data as carefully as the code. When I depend on a source I don't control, I now compare it with the real world before I build on it, and I ask what users will see when it's wrong."
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 6,
+  "text": "\"One failure that stuck with me was on a side project, Bus Times, an app that shows the next bus for 120 stops in Seattle.\n\nI built the first version on an assumption I never tested: that the city's data was current. It wasn't. The data comes in late, so the app could tell you a bus was still on its way when it had already gone. I found out when [how you noticed: a missed bus, a user's message]. The code did what I'd written it to do, but the app failed at its one job, and that was my mistake. I had checked that my code worked, but not that the answer was right.\n\nTo fix it, I compared the predictions with when buses really came. Now the app corrects each time using the last ten trips of the same bus. About 900 people open it each week.\n\nWhat I took from it is to question the data before I build on it. When I depend on a source I don't control, I now check it against reality first, and I ask what the user will see if it's late or wrong. [One short example of doing this at work.]\""
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 7,
+  "text": "The one that comes to mind is from a side project of mine, Bus Times. It's an app that shows the next bus for 120 stops in Seattle.\n\nMy mistake was trusting the city's data. I built the app to take the arrival times from the feed and show them, and I didn't check them against real buses first. But the data comes in late, so the app could tell you a bus was still on its way when it had already gone. For an app with only one job, that's a real failure. The code did what I'd written it to do, but the answer it gave people was wrong.\n\nI couldn't fix the city's feed, so I had to work with the delay. Now the app looks at the last ten trips of the same bus and uses them to correct each time before showing it. About 900 people open it each week.\n\nWhat I took from it is that code can work exactly as designed and still be wrong, if you never test what you assumed about the data. So now, when I depend on a source I don't control, I compare it with what's really happening before I build on top of it. I'd much rather find that problem myself than have a user find it at a bus stop."
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 8,
+  "text": "One failure that changed how I work came from a side project of mine, Bus Times, an app that shows the next bus for 120 stops in Seattle.\n\nI took the city's data at face value. I assumed that if the feed said a bus was three minutes away, it was three minutes away. But the data comes in late, so the app was showing wrong times. I found out when [how you noticed: you missed a bus, a user told you, you compared times at a stop]. That was my failure: a bus app has one job, and I hadn't checked its most important input against the real world.\n\nI couldn't fix the city's feed, so I had to work around it. I looked at how the same bus had actually run on its recent trips, and now the app corrects each prediction using the last ten. About 900 people open it each week.\n\nWhat I took from it is that code can do exactly what I wrote and still give people the wrong answer. Now, when I depend on data I don't control, I ask early on how it could be late or wrong, and I compare it with what's really happening before I build on top of it."
+ },
+ {
+  "kind": "people",
+  "name": "software/failure",
+  "n": 9,
+  "text": "One that taught me a lot was on a side project of mine, Bus Times, an app that shows the next bus for 120 stops in Seattle.\n\nI built the first version on the assumption that the city's data was right. It wasn't: the data comes in late, so the app could tell you a bus was still on its way when it had already gone. [How you found out: a user told you, or you missed a bus yourself.] For an app with one job, that's a real failure, and it was my mistake. I had checked that my code handled the data correctly, but I had never stood at a stop and compared the screen to the street.\n\nI couldn't fix the city's data, so I worked around it. The app now corrects each time using the last ten trips of the same bus. About 900 people open it each week.\n\nWhat I took from it is that code can do exactly what I wrote and still give people a wrong answer. So now, when I depend on data I don't control, I check it against the real world before I build on it, and I ask early what happens if it's late or wrong."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 0,
+  "text": "My greatest weakness is that I can stay on a hard problem by myself for too long before I bring in other people. I enjoy digging, and sometimes that pays off. At Harborline, I found the query behind our Monday outages and cut the page's load time from 3.1 seconds to 0.4. But the same habit can work against me: I can spend hours on something a teammate could have cleared up in ten minutes, and what I learn along the way stays in my head.\n\nI work on it in two ways. First, I set a time limit. If I haven't made real progress by then, I write down what I've tried and ask someone. Often, writing it down shows me what I missed. Second, I try to share what I know before anyone needs it. I wrote the runbook for our payment queue, and now the whole team uses it on call, so an incident doesn't depend on one person's memory.\n\nI still feel the pull to solve it alone, but I catch it much earlier now."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 1,
+  "text": "My greatest weakness is that when I get hold of a hard problem, I tend to keep it to myself for too long. I like digging until I find the cause, and that has paid off. At Harborline, I found the query behind our Monday outages and cut the page's load time from 3.1 seconds to 0.4. But the same habit means I sometimes spend time on something a teammate could have helped me with sooner, and what I learn can stay in my head.\n\nI work on that in two ways. First, I set a time limit when I start digging. If I'm still stuck when it runs out, I write down what I've tried and ask someone. Second, I write things down for the team. For example, I wrote the runbook for our payment queue, and now the whole team uses it on call, so nobody has to depend on me to fix a problem there.\n\nI still have to be deliberate about it, because my instinct is to try one more thing first. But I've learned that asking early usually gets the team to the answer faster, and that matters more than solving it alone."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 2,
+  "text": "My greatest weakness is that I tend to hold on to a problem by myself for too long. I like digging until I find the root cause, and sometimes that pays off. At Harborline, I tracked our Monday outages down to a single query, and fixing it took the page load from 3.1 seconds to 0.4. But the same instinct can work against me, because I can keep digging when a teammate could have pointed me in the right direction much sooner.\n\nSo now I set myself a time limit. If I'm not making real progress by then, I write down what I've tried and what I've ruled out, and I ask someone. Writing it down helps too, because sometimes I spot the answer myself, and if I don't, the other person can start from where I stopped.\n\nBeing on call has also taught me how much it matters to share what I know. I wrote the runbook for our payment queue so nobody has to work it out alone in the middle of an incident, and the whole team uses it now. My first instinct is still to solve things on my own, so I have to stay deliberate about it, but I'm much quicker to bring people in than I used to be."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 3,
+  "text": "My greatest weakness is that I tend to go quiet when I'm deep in a problem. I like tracing something all the way to its cause, and that helps with work like finding the query behind our Monday outages at Harborline. The downside is that I can hold on to a problem too long before I ask for help or tell people what I've found, and then the knowledge sits only in my head.\n\nBeing on call one week in five has made me take that seriously, because whoever has the next shift needs to know what I know. So I now share what I've ruled out while I'm still working, even if I don't have the answer yet, and I ask for a second pair of eyes sooner. I also write things down for other people. For example, I wrote the runbook for our payment queue, and the whole team uses it on call.\n\nMy instinct is still to dig a little longer on my own, so I have to be deliberate about it, but I've seen how much more useful my work is when other people can pick it up without me."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 4,
+  "text": "My greatest weakness is that I can hold on to a hard problem too long before I ask for help. I enjoy digging into things like slow queries and outages, and it's easy for me to think I'm one step away from the answer when a teammate could save me time.\n\nBeing on call has made me more aware of it, because during an incident, working quietly on your own costs everyone. So now I set myself a time limit. If I'm still stuck when it runs out, I post what I've tried and what I think is going on, and I ask for another pair of eyes. I also try to write down what I learn, so that it doesn't stay in my head. The runbook I wrote for our payment queue is a good example, and the whole team uses it on call.\n\nI still have to be deliberate about asking early, especially when the problem is interesting, but I'm better at it than I used to be."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 5,
+  "text": "I tend to dig into a problem alone for too long before I bring other people in. I like tracing things to the root cause, and sometimes that pays off. At Harborline, I found the query behind our Monday outages and cut the page's load time from 3.1 seconds to 0.4. But the same habit can mean I spend an extra hour on something a teammate could have answered in five minutes, or that people don't know where I am with it.\n\nSo now I set myself a time limit. If I'm still stuck when it runs out, I post what I've tried and what I suspect, and I ask for help. During an incident, I keep that limit much shorter.\n\nI also try to write down what I learn so it doesn't stay in my head. I wrote the runbook for our payment queue, and the whole team now uses it on call. My instinct is still to keep digging, but I'm much quicker to notice it and speak up."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 6,
+  "text": "My greatest weakness is that I tend to stay with a hard problem on my own for too long before I bring other people in. I like digging until I find the root cause, and sometimes that pays off. At Harborline, I traced our Monday outages to a single query, and fixing it took the page load from 3.1 seconds to 0.4. But the same habit can mean I spend hours on something a teammate could have helped me with in ten minutes, or that what I learn stays in my head.\n\nI work on it in two ways. First, I set a time limit: if I'm not making real progress by then, I write down what I've tried and ask someone. Second, I share what I learn. For example, I wrote the runbook for our payment queue, and now the whole team uses it on call, so nobody has to work it out alone at 2 a.m.\n\nI still have to be deliberate about asking early, but writing down what I've tried makes it easier, and sometimes it even shows me the answer."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 7,
+  "text": "My greatest weakness is that I tend to hold on to a hard problem by myself for too long. I like digging until I find the root cause, and sometimes that pays off. At Harborline, I traced our Monday outages to a single query, and fixing it took the page load from 3.1 seconds to 0.4. But the same instinct can work against me, because I can spend hours on something a teammate could have helped me solve with one question.\n\nBeing on call has made me more aware of it, because when something is broken, the team needs an answer quickly, and it doesn't matter who finds it. So now I set a time limit when I start on a problem. If I'm still stuck when it runs out, I write down what I've tried and what I've ruled out, and I ask for help. I also try to share what I learn so the next person doesn't have to start from zero. For example, I wrote the runbook for our payment queue, and the whole team uses it on call.\n\nI still have to be deliberate about it, especially when I feel like I'm close to the answer, but I'm much better at asking early than I used to be."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 8,
+  "text": "My greatest weakness is that I tend to hold on to a problem by myself for too long. When something is broken, I want to dig until I understand it completely, and I don't always stop to tell people what I've found or ask for help. That persistence is useful for things like tracking down the query behind our Monday outages at Harborline. But on a team, if I'm the only one who understands a problem, that's a risk, especially when someone else is on call.\n\nSo I work on it in two ways. I try to share what I know early, even when it's incomplete, and ask for a second opinion before I'm truly stuck. I also write things down so the knowledge doesn't stay with me. For example, I wrote the runbook for our payment queue, and now the whole team uses it on call. My instinct is still to solve it alone first, so I have to be deliberate about this, but I've seen how much better it works when the whole team can handle a problem."
+ },
+ {
+  "kind": "people",
+  "name": "software/weakness",
+  "n": 9,
+  "text": "My greatest weakness is that when a problem interests me, I tend to dig into it alone for too long before I bring other people in. I like tracing something all the way to the cause. That helps with work like finding the query behind our Monday outages at Harborline, but it can also mean that my team doesn't know what I've learned or where I'm stuck.\n\nBeing on call one week in five has made me take that seriously, because knowledge that sits only in my head is no use to whoever has the next shift. So I now set a time limit when I start investigating. If I don't have a clear lead by then, I post what I've tried and ask for another pair of eyes. I also write things down for the team. For example, I wrote the runbook for our payment queue, and the whole team now uses it on call.\n\nMy instinct is still to try one more thing before I speak up, so I keep working at it, but the time limit helps me catch it sooner."
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 0,
+  "text": "In 2025, two friends and I ran a Used Book Day to raise money for our school library. We collected 400 books, but we only sold 260. That left 140 books, about a third of what people had given us, still sitting there at the end.\n\nWe did raise money for the library, but I count those 140 books as a failure. Collecting 400 books felt like success, but it was only half the job. The real goal was to sell them.\n\nWhat I took from it is that a full table doesn't mean a good sale. If I did it again, I'd think about the buyers first: which books students actually want, how to price them, and what to do with the slow ones before the day is over. I'd also check how sales were going during the day, while there was still time to change something.\n\nThat's how I'd think about working in your store, too. Putting products on the shelf is only the start. I'd want to notice what's selling and what isn't, and help customers find what they came for."
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 1,
+  "text": "In 2025, two friends and I ran a Used Book Day to raise money for our school library. We collected 400 books, and I was proud of that number. But we only sold 260, so 140 books, about a third of what we collected, didn't sell.\n\nWe still helped the library, but I count those 140 books as a failure. I was treating a big pile of books as success, when the real goal was to sell them. People had given us those books, and we didn't find buyers for all of them.\n\nWhat I took from it is that getting stock in is only half the job. If I did it again, I'd ask students what they like to read before collecting, and I'd put as much effort into selling as into collecting. I'd also check what wasn't moving during the day and change the display or drop the price while there was still time.\n\nThat's how I'd think in your store, too: pay attention to what customers actually want, notice what's sitting on the shelf, and speak up early."
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 2,
+  "text": "In 2025, two friends and I ran a Used Book Day to raise money for our school library. We collected 400 books, and I was proud of that number. But we sold only 260, so 140 books, about a third of what we had, were left at the end.\n\nWe did raise money for the library, but I count those 140 books as a failure, and I own my part in it. We did well at collecting books, but getting them sold was the real job, and we fell short there.\n\nIt taught me that having a lot of stock doesn't mean much if it isn't what people want, or if they don't notice it. If I ran it again, I'd ask students what they like to read before collecting anything, put the most popular books up front, and cut prices before the end of the day instead of being left with extras.\n\nThat's one reason I want to work in a store. I'd like to learn how you decide what to put out, where it goes, and when to mark it down. And when something isn't selling, I want to be the person who notices early and says something."
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 3,
+  "text": "When I was shift lead at my high school's store, I was responsible for the cash box. I counted it every day, and on four days, the count was wrong. We served about 80 customers a day at lunch, so it was busy, but that's not an excuse. The cash was my job, and on those days I didn't get it right.\n\nIt was right on the other 170 of 174 days, and I'm proud of that, but the four misses taught me more. When money is off, it matters to the people who trusted you with it. Counting every day also meant that a mistake showed up that same day, instead of getting buried under a week of sales.\n\nWhat I took from it is to treat the cash as carefully in a rush as when it's quiet, and never to skip the count. If my drawer were ever off here, I'd tell you right away, even if it was only by a dollar. I'd rather own a mistake than have you find it later."
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 4,
+  "text": "For two years I ran the school store at my high school, and I counted the cash box every day. We had about 80 customers in a lunch period, and there were four of us working. Out of 174 days, the cash box was right on 170. On the other four, it was wrong.\n\nI count those four days as a failure. I was the shift lead and I did the counting, so the cash box was my responsibility, even on a busy day with other people helping.\n\nWhat I took from it is that being right most of the time isn't the same as being right. When it's someone else's money, every count matters, including the one at the end of a rush. If my drawer is ever off here, I'll tell a manager right away, with the exact amount. I won't guess, and I won't hope it evens out the next day.\n\nI'm proud of the 170 days, but the four are the reason I'd be careful with your register from my first shift."
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 5,
+  "text": "For two years I ran my high school's store, and counting the cash box every day was my job. Out of 174 days, it was right on 170. That means on four days, it was wrong.\n\nWe had about 80 customers in one lunch period and four of us working, so it got busy. But I was the shift lead and I did the count, so I see those four days as my failure, not my classmates'. When the money doesn't match, it doesn't matter how good the rest of the shift was.\n\nWhat I took from it is that being almost right isn't the goal with someone else's money. The time to be careful is during the rush, with every sale and every bit of change, because by the time you count at the end, the mistake has already happened. I'm proud of the 170 days, but I remember the four.\n\nIn your store, I'd bring that same care to the register. And if my drawer were ever off, I'd tell you right away, even if it was my mistake."
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 6,
+  "text": "For two years I ran my high school's store, and I counted the cash box every day. My goal was for it to be right every single time, and I missed that. Out of 174 days, it was off on four.\n\nFour days may not sound like a lot, but I was the shift lead, so the cash box was my responsibility. We served about 80 customers a day, all at lunch, and in a rush like that, one small mistake with change is enough to throw off the count.\n\nWhat I took from it is that being careful most of the time isn't enough with money. You have to be just as careful with the last customer in the rush as with the first. It also showed me why you count every day: you find out about a problem that same day, not weeks later. The box was right on the other 170 days, and I'd bring that same habit to your register. If my count were ever off here, I'd tell you right away."
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 7,
+  "text": "In 2025, two friends and I ran a Used Book Day to raise money for our school library. We collected 400 books, but we only sold 260. That left 140 books that people had given us and that we didn't turn into money for the library.\n\nI was glad about the 260, but I count the other 140 as a miss, and I was one of the three people responsible for it. Collecting a lot of books felt like success, but a full table doesn't help the library. Only the books people buy do.\n\nWhat I took from it is that getting stock in is only half the job. If I did it again, I'd ask students beforehand what they wanted to read, collect more of that, and have a plan for the slow sellers, like marking them down before the end of the day.\n\nThat's also how I'd like to work in a store: pay attention to what's selling and what's just sitting there, and tell someone early instead of finding out at the end."
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 8,
+  "text": "\"For two years I ran my high school's store, and part of my job was counting the cash box every day. Over 174 days, it was right on 170. That means that on four days, it was wrong.\n\nWe served about 80 customers a day, all during lunch, so it was busy. But I was the shift lead and the cash box was my responsibility, so I count those four days as my failures, even though there were four of us working.\n\nWhat I took from it is that being fast doesn't help if the money is wrong at the end. It also showed me why you count every single day, even when everything seems fine. If you count daily, you know which day the problem happened. If you skip it, a small mistake can hide for weeks.\n\nI'm proud of the 170 days, but the four are the ones that taught me to be careful. If I'm on your register and my count is off, I'll tell you that same day, and I won't try to explain it away.\""
+ },
+ {
+  "kind": "people",
+  "name": "store/failure",
+  "n": 9,
+  "text": "In my last two years of high school, I ran the school store at lunch with three classmates. We had about 80 customers a day, and I counted the cash box every day. Over 174 days, the count was wrong on four of them.\n\nFour days may not sound like a lot, but I count those as failures. The cash box was my job, and when the number is off, it doesn't matter how busy lunch was. I was the shift lead, so it was on me, not on my classmates.\n\nWhat I took from it is that being right most days isn't the goal with someone else's money. The goal is to be right every day, and if the count is off, to say so and not hide it. I'm proud that it was right on the other 170 days, but I remember the four.\n\nThat's how I'd work here, too. I'd learn your way of handling cash, take my time with the count even when it's busy, and if something didn't match, I'd tell my manager right away."
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 0,
+  "text": "\"My greatest weakness is that I haven't worked in a real store yet. My experience is two years running my high school's store, where we served about 80 customers a day at lunch. That taught me to handle a rush, use a Square register, and count the cash box every day. It was right on 170 of 174 days.\n\nBut I know a full store is different. There will be things I haven't done before, like your register system, your return rules, and longer shifts. So my plan is simple: in my first weeks, I'll write down what I'm taught, ask when I'm not sure instead of guessing, and check my work the way I checked that cash box. I'm also free every evening and weekend, so I can take plenty of shifts and learn quickly.\""
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 1,
+  "text": "My greatest weakness is that I haven't worked in a full-size store yet. My experience is a school store, where I ran the lunch shift with three classmates for about 80 customers a day. A real store has more products, longer shifts, and systems I haven't used, so I'll have things to learn at the start.\n\nWhat I do have is a good base. I know the Square register, I'm used to a lunch rush, and I counted the cash box every day. It was right on 170 of 174 days. I'm careful with the basics, and when I don't know something here, I'll ask instead of guessing, so I learn it the right way the first time."
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 2,
+  "text": "My greatest weakness is that I haven't worked in a full-size store yet. My experience is from my high school's store, where I was a volunteer shift lead for two years. We served about 80 customers a day, but only at lunch, and with a team of four. So a full shift, a bigger team, and your systems will be new to me, and I'll have questions in the first few weeks.\n\nWhat I can promise is that I'm careful and I show up. I counted the cash box every day, and it was right on 170 of 174 days. I already know the Square register, and I'm comfortable talking to customers in English and Portuguese. When I'm not sure how you want something done, I'll ask rather than guess, and I'll write down the answer so you don't have to tell me twice."
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 3,
+  "text": "My greatest weakness is that I haven't worked in a regular store yet. My experience is from my school store, where I was shift lead for two years. We served about 80 customers a day, but only at lunch and with a team of four. A full shift, a bigger team, and a lot more products will be new to me, so I'll have things to learn at the start.\n\nWhat I do bring is the basics. I've used a Square register, I've dealt with a daily rush, and I counted the cash box every day. It was right on 170 of 174 days. To get up to speed here, I'll ask questions early, write down what I'm shown, and take any shifts you need covered. I'm free every evening and on weekends, so I can get a lot of practice quickly."
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 4,
+  "text": "My greatest weakness is that I haven't worked in a real store yet. My experience is from my school store, where I was a volunteer shift lead for two years. We had about 80 customers a day, all at lunch, and I knew the place inside out. Your store will have more products, longer shifts, and customers I've never met, so I'll have things to learn at the start.\n\nWhat I can already do is handle a rush, use a Square register, and take care of money. I counted the cash box every day, and it was right on 170 of 174 days. For the rest, I'll ask questions early, write down what I'm told, and take any shifts you need covered in the evenings and on weekends, so I learn quickly."
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 5,
+  "text": "My greatest weakness is that I haven't worked in a full-size store yet. I ran my school store for two years, but that was at lunch, with three classmates and about 80 customers a day. A full shift, a bigger stockroom, and your way of handling things like returns will be new to me, so I'll have more to learn at the start than someone who has done this before.\n\nWhat I do have is a base to build on. I've used a Square register, I'm used to a lunch rush, and I counted the cash box every day. It was right on 170 of 174 days. In my first weeks here, I'd write down your procedures, ask when I'm not sure instead of guessing, and take any shifts that help me learn faster. I'm free every evening and on weekends, starting today."
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 6,
+  "text": "My greatest weakness is that I haven't worked in a full-size store yet. I ran my school store for two years, but that was only at lunch, with three classmates and about 80 customers a day. A full shift, a bigger team and a lot more products will be new to me, so I'll have things to learn at the start.\n\nWhat I'll do about it is ask questions early, write down how you do things here, and take the extra evening and weekend shifts so I learn faster. The basics are already there: I've used a Square register, I'm used to serving a line of customers, and I counted the cash box every day. It was right on 170 of 174 days. I'd bring that same care to learning your store."
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 7,
+  "text": "My greatest weakness is that I haven't worked in a full-size store yet. My experience is from my school store, where I ran the lunch shift with three classmates for about 80 customers a day. That was busy, but it was a short shift with a small team, so I know I'll have things to learn here, like your products, your systems, and the pace of a full shift.\n\nWhat I do have is a good base. I've used a Square register, and I counted the cash box every day for two years. It was right on 170 of 174 days. So I'm careful, and I show up. In my first few weeks, I plan to write down what I'm taught, ask when I'm not sure instead of guessing, and take any shifts that help me learn faster. I'm free every evening and on weekends, so I can start right away."
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 8,
+  "text": "My greatest weakness is that I haven't worked in a full-size store yet. My experience is from my school store, where I was a volunteer shift lead for two years. We served about 80 customers a day, but it was only at lunch, with three classmates, and most of what we did was simple. So I know I'll have things to learn here, like your products, your systems, and how a full shift runs.\n\nWhat I do have is a good base. I've used a Square register, I'm comfortable with customers, and I'm careful with money. I counted the cash box every day, and it was right on 170 of 174 days. When I start, I plan to write things down, ask questions early instead of guessing, and ask my manager what I should work on first. I'm also free every evening and on weekends, so I can take plenty of shifts and learn quickly."
+ },
+ {
+  "kind": "people",
+  "name": "store/weakness",
+  "n": 9,
+  "text": "\"My greatest weakness is that I haven't worked in a paid store job yet, so there are things I'll need to learn, like your systems, your products, and how you handle a full shift. The closest I've come is running my high school's store for two years. We served about 80 customers a day at lunch, and I counted the cash box every day. It was right on 170 of 174 days. So I know the basics of helping customers and being careful with money, but I also know a real store is bigger and busier. I plan to handle that by asking questions early, writing things down, and taking any shifts you need covered while I learn. I'm free every evening and on weekends, so I can get that practice quickly.\""
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 0,
+  "text": "When I started training new hires at Brightline, I failed one of them. I had been focused on getting our first reply time down, and I assumed that if someone knew our refund rules and our saved replies, they were ready for the queue.\n\nOne new hire, [first name], got an angry call in [first week / second week] about [what the customer was upset about]. They knew the policy, but I had never shown them how to calm someone down before explaining it. The call went badly, and [what happened: the customer asked for a manager / left a bad rating / canceled].\n\nThat was my failure, not theirs. I had taught the rules and skipped the hard part of the job. I told them so, and I took over the customer's case and [how you resolved it].\n\nThen I changed how I train. Now [the change you made, such as practicing angry calls together before a new hire takes one alone], and I check in after their first few tough calls instead of waiting for them to come to me.\n\nI've trained 11 people so far, and our team's first reply time went from 9 hours to 2, while I've kept my own customer satisfaction at 96%. What I took from it is that knowing the answer and being ready for the conversation are two different things, and now I train for both."
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 1,
+  "text": "\"When I started training new hires at Brightline, I failed one of them. I spent most of our time on refund rules and the steps in Zendesk, and I barely covered angry calls. I assumed that part would come with practice.\n\nThen [new hire] got a call from a customer who was upset about [issue]. They knew the policy, but not how to calm the customer down, and [what happened: the call was escalated / the customer left a bad rating]. That was on me, not on them. I had taught what I found easy to explain, not what they needed most.\n\nI told my manager that, and I sat down with the new hire to go through the call. Then I changed the training. Angry calls became a core part of it, with [practice calls / listening in on real calls] before anyone took one alone. I also started asking each new hire what they felt least ready for, instead of guessing.\n\nI've now trained 11 people, and refunds and angry calls are the two things I cover with every one of them. [Result you saw, such as fewer escalations from new hires.] What I took from it is that when someone I trained struggles, I look at my training first.\""
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 2,
+  "text": "When I started working on our first reply time at Brightline, it was 9 hours for a team of 12, and I was eager to fix it. My first attempt didn't work. [What you tried first, e.g., \"I wrote a batch of saved replies on my own and rolled them out without asking the team.\"] The result was [what went wrong, e.g., \"people barely used them, and reply times hardly moved\"].\n\nThat was my mistake. I had [the cause, e.g., \"guessed at what the team needed instead of asking the people answering the tickets\"].\n\nI owned it with my team, and then I [what you did to fix it, e.g., \"sat down with them, went through the tickets that were piling up, and rebuilt the plan around what we found\"]. We ended up with a new sorting rule and 30 saved replies, and first reply time dropped from 9 hours to 2.\n\nWhat I took from it is [your lesson, e.g., \"to test an idea with the people who will use it before I roll it out\"]. I use that now when I train new hires. I've trained 11 so far, and I [how you apply it, e.g., \"ask each of them what's confusing or slowing them down, because they notice things I've stopped seeing\"]."
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 3,
+  "text": "\"At Brightline, our first reply time was 9 hours, and I was working on bringing it down. My mistake was [what you got wrong, e.g. 'writing the first saved replies on my own, without asking the rest of the team what they needed'].\n\nI realized it wasn't working when [what you saw, e.g. 'people kept rewriting the replies or skipping them']. That was on me. I had moved ahead on [the assumption you made] without checking it first.\n\nSo I told the team I'd gotten it wrong, and I [what you did to fix it, e.g. 'went through real tickets with them and rewrote the replies around the questions we got most']. We ended up with 30 saved replies and a new sorting rule, and first reply time for our team of 12 went from 9 hours to 2.\n\nWhat I took from it is to test my idea with the people who'll use it before I roll it out. I've used that since, when [a real example, e.g. 'I train new hires: I ask them what's unclear and change the training based on what they say'].\""
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 4,
+  "text": "\"When I started training new hires at Brightline, I failed one of the first people I trained. I taught the job the way I would have wanted to learn it: I covered the refund rules, explained how I handle angry calls, and asked if there were any questions. There weren't, so I assumed we were fine.\n\nThen they took a tough refund call on their own, and it went badly. [One sentence on what happened, such as the wrong refund being promised or the customer asking for a manager.] I stepped in and sorted it out with the customer, but the mistake was mine. I had treated 'no questions' as 'ready', and I had never watched them handle a hard call before leaving them to it.\n\nI told them that directly, because I didn't want them to carry the blame for my training. Then I changed how I train. Now [your real change, such as practicing angry calls together first, then listening in on their first few live ones]. I also stopped asking 'Any questions?' and started asking 'Show me how you'd handle this.'\n\nI've trained 11 people so far, and [a true result, such as how later hires did on their first hard calls]. What I took from it is that explaining something well doesn't mean the other person can do it yet. Now I check early, while a mistake is still easy to fix.\""
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 5,
+  "text": "At Brightline, I train our new hires on refunds and angry calls. Early on, I failed one of them. [Name or \"One new hire\"] was picking things up quickly, so I assumed they were ready and moved them to live calls after [number] days. I had covered the refund rules well, but I hadn't given them enough practice with upset customers.\n\nThen they got a really angry caller about [issue]. They froze, and [what happened, e.g., \"the customer hung up and asked for a manager\"]. I called the customer back and fixed the problem, but the new hire's confidence had taken a hit, and that was on me. I had judged readiness by how well they knew the rules, not by how they handled pressure.\n\nI told them that directly, and we spent the next week doing practice calls together. Then I changed how I train. Now every new hire [your change, e.g., \"role-plays three angry calls with me and listens in on live ones\"] before taking calls alone.\n\nI've trained 11 people so far, and [result, e.g., \"nobody since then has gone into a first tough call unprepared\"]. What I took from it is that when someone says \"I've got it,\" I shouldn't just take that as a yes. I should give them a safe place to show me first."
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 6,
+  "text": "\"One that stuck with me was at Brightline, where I'm a Senior Support Specialist. Part of my job is training new hires on refunds and angry calls. With one of them, [what I got wrong, e.g. I covered the refund rules but didn't give them enough practice with upset customers before they went live].\n\nI found out when [what happened, e.g. a call went badly and the customer asked for a manager]. The new hire was doing their best. The gap was in how I had prepared them, so that was my failure, and I told [my manager / the new hire] so.\n\nTo fix it, I [what I did right away, e.g. sat in on their next few calls and went over each one with them afterward]. Then I changed how I train: [the lasting change, e.g. everyone now practices angry calls with me before they take a real one].\n\nThe result was [what improved, for that person or for later hires]. I've trained 11 people so far, and what I took from that experience is that explaining something isn't the same as preparing someone to do it. Now I check that a person can do the hard part before I call the training finished.\""
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 7,
+  "text": "\"When I joined Brightline, our team of 12 was taking about nine hours to send a first reply. I set out to fix that, and my first attempt failed. [Confirm or replace with what really happened: I wrote a batch of saved replies on my own and rolled them out without asking the team what they needed. Some sounded stiff, some didn't fit the questions customers were asking, and most people went back to typing their own.]\n\nThat was my mistake. I had treated it as a writing problem and hadn't talked to the people who would use the replies every day.\n\nSo I started over. [Confirm or replace: I asked my teammates which questions they answered most often, looked at where tickets were getting stuck, and had a few people test the new replies before everyone got them.] We ended up with 30 saved replies and a new sorting rule, so tickets were handled in a better order. First reply time dropped from nine hours to two.\n\nWhat I took from it is to involve the people who will use something before I build it, and to test it small first. I use that when I train new hires, too. I've trained 11 so far, and I ask each of them [confirm or replace: what was confusing, so I can fix it for the next person].\""
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 8,
+  "text": "\"At Brightline, I train our new hires on refunds and angry calls. Early on, I got one of those trainings wrong. I focused on [what you covered, e.g., the refund rules and steps] and didn't spend enough time on [what you missed, e.g., practicing a live angry call]. I assumed that if someone knew the policy, they could handle the conversation.\n\nThey couldn't, and that was on me, not them. [What happened, in one sentence: e.g., a new hire's first tough call went badly and I had to step in.] I had signed off on them being ready without really checking.\n\nI owned it with [the new hire / my manager], and we fixed the immediate problem by [what you did]. Then I changed how I train. Now I [the change you made, e.g., run practice calls and sit in on the first few real ones] before anyone works alone.\n\nI've trained 11 people so far, and since that change, [the result you saw]. What I took from it is that explaining something clearly isn't the same as making sure someone can do it. Now I check for that before I call anyone ready.\""
+ },
+ {
+  "kind": "people",
+  "name": "support/failure",
+  "n": 9,
+  "text": "\"When I started training new hires at Brightline, I got one of the early ones wrong. I spent most of the time on the refund rules and Zendesk, because those were easy to teach, and not enough on angry calls. Then [new hire] got a really upset customer in [their first week or two], didn't know how to calm things down, and [what happened: the call was escalated, the customer asked for a refund, etc.].\n\nThat was my failure, not theirs. I had taught the policy and assumed the hard conversations would come with practice. I also hadn't asked them what they felt unsure about.\n\nI [stepped in and called the customer back], and then I told [my manager / the new hire] that I had left a gap in the training. After that, I changed how I train. Angry calls now get as much time as refunds. We [practice them out loud before the person takes one alone], and I ask each person directly what they don't feel ready for.\n\nI've now trained 11 people, and handling angry calls is a core part of what I teach. What I took from it is that knowing the rules isn't the same as being ready, and it's my job to check before a customer finds the gap.\"\n\n*[Replace the brackets with what really happened. Your resume doesn't include a failure, so I built this story around your training work. If it doesn't match your experience, swap in a real one and keep the same order: what went wrong, your part in it, what you fixed, what changed.]*"
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 0,
+  "text": "My greatest weakness is that I tend to jump in and fix things myself instead of handing them off. I answer about 45 tickets a day, so when a new hire gets stuck on an angry call or a tricky refund, my instinct is to take it over because it's faster. That solves the problem for that customer, but the new person doesn't learn as much, and it pulls me away from my own work.\n\nI've noticed this most while training new hires at Brightline, 11 so far. What I work on now is coaching first: I ask how they would handle it, let them take the lead, and step in only if the customer needs it. I also try to put what I know into things the whole team can use, like the 30 saved replies I wrote, so people don't have to come to me for every answer.\n\nI still feel the urge to grab the ticket, especially on a busy day, but I'm better at catching it. I remind myself that a team that can solve problems without me is worth more than one ticket closed a few minutes sooner."
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 1,
+  "text": "My greatest weakness is that I tend to jump in and fix things myself instead of letting someone else work through them. I answer about 45 tickets a day, so I'm used to moving fast, and when a newer teammate gets stuck on a hard ticket or an angry call, my first instinct is to take it over. That solves the problem for the customer, but it doesn't help my teammate handle the next one.\n\nI notice it most when I'm training new hires, and I've trained 11 so far at Brightline. What I work on now is asking, \"What would you try first?\" before I offer an answer, and stepping in only if the customer needs it. I also try to write down what I know so it doesn't stay in my head. For example, I built a set of 30 saved replies the whole team can use, and along with a new sorting rule, that helped us cut our first reply time from 9 hours to 2.\n\nI still feel the urge to take over, especially when the queue is full, but I'm much better at catching it. I've learned that a few extra minutes of coaching now saves the whole team time later."
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 2,
+  "text": "\"My greatest weakness is that I tend to take on too much myself instead of handing it off. I answer about 45 tickets a day, and I like solving problems, so when a tough one comes in, my instinct is to grab it. The trouble is that if I'm always the one who handles the hard tickets, the rest of the team doesn't get the practice, and I become a bottleneck.\n\nTraining new hires has pushed me to work on this. I've trained 11 people so far on refunds and angry calls, and I've learned that they improve faster when I coach them through a hard case than when I step in and fix it. So now, before I take something over, I ask myself whether someone else could handle it with a little guidance. I also try to put what I know into shared tools, like the 30 saved replies I wrote, so people don't have to come to me for the answer.\n\nI still feel the pull to jump in, especially on a busy day, but I'm much better at catching it.\""
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 3,
+  "text": "My greatest weakness is that I tend to take on too much myself. I answer about 45 tickets a day, and when a hard one comes in, like an angry customer or a messy refund, my first instinct is to handle it on my own because I know I can do it quickly. The problem is that it doesn't help the team learn, and it makes me a bottleneck.\n\nTraining new hires has made me more aware of it. I've trained 11 people so far on refunds and angry calls, and they get better by handling the hard conversations themselves, not by watching me do it. So now, when I want to step in, I ask myself whether the person needs me to take over or just needs some guidance. I also try to put what I know where everyone can use it. For example, I wrote 30 saved replies that, along with a new sorting rule, helped cut our first reply time from 9 hours to 2.\n\nI still feel the pull to jump in, especially on a busy day, but I'm much better at noticing it and coaching instead."
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 4,
+  "text": "My greatest weakness is that I tend to step in too quickly instead of letting other people work through a problem. I answer about 45 tickets a day, so my instinct is to see an issue and fix it. That works in the queue, but it doesn't always work when I'm training someone.\n\nI've trained 11 new hires at Brightline, and refunds and angry calls are the hardest part for most of them. When someone is struggling with an upset customer, I want to jump in and take over. That solves the problem for the customer, but the new hire doesn't get the practice they need.\n\nSo I'm working on holding back. I try to ask, \"What would you do next?\" before I offer an answer, and I save my feedback for after the call unless the customer really needs me to step in. I also try to put what I know into things the whole team can use, like the 30 saved replies I wrote, so people don't have to depend on me.\n\nI still feel the urge to jump in, but I'm better at noticing it and asking myself whether the person needs my help or just needs a little more time."
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 5,
+  "text": "My greatest weakness is that I tend to fix things myself instead of handing them off. I answer about 45 tickets a day, so when a tricky one comes in, my instinct is to just take it, because that feels faster. The trouble is that it only helps once, and nobody else learns how to handle the next one.\n\nWhat helps me is asking, \"Will this come up again?\" If the answer is yes, I try to turn it into something the whole team can use. That's the thinking behind the 30 saved replies I set up, which, along with a new sorting rule, helped cut our first reply time from 9 hours to 2. I do the same when I train new hires: I let them work through the hard call and coach them afterward, rather than stepping in.\n\nI still feel the pull to jump in, especially on a busy day, but I'm much quicker to catch it now."
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 6,
+  "text": "My greatest weakness is that I tend to fix things myself instead of handing them off. I answer about 45 tickets a day, so when I see a tricky one, my instinct is to just take it, because that feels faster than explaining it to someone else. The problem is that it doesn't scale. If I'm the one who always handles the hard cases, my teammates don't get the practice, and the team depends too much on me.\n\nWhat helps is putting what I know into something other people can use. When we needed to speed up our first replies at Brightline, working faster on my own wouldn't have been enough. I set up a new sorting rule and wrote 30 saved replies the whole team could use, and our first reply time went from 9 hours to 2. I try to bring the same approach to training. I've trained 11 new hires on refunds and angry calls, and the goal is for them to handle those calls without me.\n\nI still feel the pull to jump in, especially on a busy day. So I ask myself, \"Does this need me, or does someone just need to be shown how?\" If it's the second one, I take the few extra minutes to show them."
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 7,
+  "text": "My greatest weakness is that I tend to take on too much myself instead of handing it off. I answer about 45 tickets a day, so I get into a rhythm where fixing a problem myself feels faster than showing someone else how to do it. That works in the moment, but it means the same question comes back to me the next time.\n\nTraining new hires has made me more aware of it. I've trained 11 people so far on refunds and angry calls, and they learn much more when I let them handle the hard conversation and give feedback afterward than when I step in. So now, when I feel the urge to take something over, I ask myself whether it really needs me or whether someone else could learn from it. If I notice I'm answering the same thing over and over, I try to write it down so the whole team can use it. That's the thinking behind the 30 saved replies I built, which, along with a new sorting rule, helped cut our first reply time from 9 hours to 2.\n\nI still have to watch for it, especially on busy days, but I'm much better at remembering that my job is to help the whole team do well, not just to clear my own queue."
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 8,
+  "text": "My greatest weakness is that I tend to step in and fix things myself when I should let someone else work through them. I answer about 45 tickets a day, so when I see a new hire stuck on a tough refund or an angry call, my instinct is to take it over. That solves the problem for the customer, but the new hire doesn't learn as much, and it adds to my own workload.\n\nI've noticed this most through training, since I've now trained 11 people at Brightline. What I'm working on is coaching first: I ask what they would do next, give them a pointer, and let them finish the conversation. I only step in if the customer really needs it. I also try to put what I know into things the whole team can use, like the 30 saved replies I wrote, so people don't have to depend on me for an answer.\n\nI still feel the urge to jump in, especially on a busy day, but I'm much better at catching it. I've learned that my job isn't just to solve the ticket in front of me, but to help the whole team solve the next one."
+ },
+ {
+  "kind": "people",
+  "name": "support/weakness",
+  "n": 9,
+  "text": "My greatest weakness is that I tend to jump in and fix things myself instead of letting someone else work through them. I answer about 45 tickets a day, so I'm used to moving fast, and when I see a teammate stuck on a hard ticket, my first instinct is to take it over. That solves the problem for the customer, but it doesn't help my teammate handle the next one.\n\nI notice it most when I'm training new hires, especially on refunds and angry calls. I've trained 11 people so far, and I've learned that they build confidence by handling the tough conversations themselves. So now I try to ask, \"What would you do next?\" before I offer an answer, and I save my feedback for after the call unless the customer really needs me to step in.\n\nI also try to put what I know where everyone can use it. The 30 saved replies I wrote are a good example. They helped our team of 12 cut first reply time from 9 hours to 2, which I could never have done by answering more tickets on my own. I still feel the urge to jump in, but I'm much better at stopping to ask whether helping means doing it myself or helping someone else learn to do it."
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 0,
+  "text": "\"When I joined Larkmont in 2023, the weekly delivery plan for our 14 stores lived in spreadsheets, and I took on moving it to a shared scheduling tool. The project worked out in the end, but I got part of the rollout wrong.\n\nMy mistake was [what you got wrong, e.g., switching all the stores over at once without enough input from the store leads]. I was focused on getting the tool up and running, and I didn't stop to check [what you missed, e.g., how each store was actually using the old spreadsheet]. As a result, [what happened, e.g., some stores kept working from the old version and we had missed deliveries that week].\n\nThat was on me, so I owned it. I told [who, e.g., my manager and the affected stores] what had gone wrong, and then I fixed it by [what you did, e.g., calling each store lead, correcting the schedule, and walking them through the tool].\n\nWe got it back on track, and in my first year we cut late deliveries from 18% to 7%. But what stuck with me is that a new process isn't finished when the tool is live. It's finished when the people using it can rely on it. Now, before I roll anything out, I [what you do differently, e.g., test it with a couple of stores first and ask them what's not working].\n\nI'd bring that to this role too: involve the people doing the work early, and if something goes wrong, say so quickly and fix it.\""
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 1,
+  "text": "When I joined Larkmont as Operations Coordinator in 2023, the weekly delivery plan for our 14 stores lived in spreadsheets. I moved it to a shared scheduling tool, and I was so focused on getting the tool right that I didn't put enough work into getting people ready for it.\n\nI had treated it as a systems change, when it was really a change to how people did their jobs. [What went wrong, in one or two sentences: for example, some stores kept working from the old spreadsheet, and a delivery was missed or double-booked.] That was my failure. The plan was mine, and I hadn't checked that everyone who depended on it was ready to use it.\n\nI owned up to it with the people affected, and then I fixed the rollout. [What you did: for example, called each store lead, walked them through the tool, and set a firm date to retire the spreadsheet.] The tool stuck, and in my first year we cut late deliveries from 18% to 7%.\n\nWhat I took from it is that a new process isn't finished when it's built. It's finished when the people using it can run it without me. Now, before I change anything, I ask the people who'll use it what could go wrong, I try it with a small group first, and I check in after launch instead of assuming silence means it's working. I'd bring that same approach to this role, because an operations manager's plans only work if the team can carry them out."
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 2,
+  "text": "When I joined Larkmont in 2023, we planned weekly deliveries for 14 stores and two trucking partners in spreadsheets. I led the move to a shared scheduling tool, and my failure was in how I handled part of that rollout.\n\n[What you got wrong, in one or two sentences. For example: a group you didn't consult, a step you rushed, or a problem you noticed too late.] The result was [what it caused: a missed delivery, a confused store, extra work for someone]. That was my responsibility, because I was the one running the change.\n\nI started by fixing the immediate problem: [what you did, and who you spoke to]. Then I changed how I was working: [the specific thing you did differently for the rest of the rollout].\n\nWe did get the new process working, and late deliveries went from 18% to 7% in my first year. But I still think about that mistake, because it taught me that [your lesson, in one plain sentence].\n\nI've carried that into my work since. [One recent example of doing it differently, such as how you train new store leads on the returns process.] As an operations manager, I'd be leading bigger changes that affect more people, so that's a habit I'd bring with me from day one."
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 3,
+  "text": "\"When I joined Larkmont as Operations Coordinator, I took over delivery scheduling for 14 stores and two trucking partners. The weekly plan lived in spreadsheets, and I decided to move it to a shared scheduling tool.\n\nMy failure was in how I handled that rollout. I focused on getting the tool set up correctly and didn't spend enough time with the people who had to use it. [Confirm or replace with what really happened: some store leads kept working from the old spreadsheet, so for a while we had two versions of the plan.] The result was [the real consequence, such as a missed delivery or a store that wasn't staffed to unload]. That was on me. I had treated it as a software change when it was really a change to how people did their jobs.\n\nOnce I saw the problem, I owned it with the stores and [what you did to fix it, such as calling each store lead, walking them through the tool, and setting a firm date to retire the spreadsheet].\n\nWe got the plan fully onto the shared tool, and in my first year, late deliveries dropped from 18% to 7%. What stayed with me is that a new process isn't finished when it's built. It's finished when the people relying on it are actually using it. Now, before I change anything, I ask the people affected what could go wrong for them, and I check in after launch instead of assuming silence means it's working. As an operations manager, I'd bring that to every process change I lead.\""
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 4,
+  "text": "\"When I moved our weekly delivery plan at Larkmont from spreadsheets to a shared scheduling tool, I got the rollout wrong at first. We have 14 stores and two trucking partners, and I put most of my effort into setting up the tool and not enough into the people who had to use it. I assumed that if the plan was clear to me, it would be clear to everyone.\n\nIt wasn't. [What went wrong, in one or two sentences: for example, who kept using the old spreadsheet, or which delivery got missed.] That was my failure, because I had treated the change as a technical project when it was really a change in how people worked.\n\nI owned it with [my manager / the stores / the trucking partners], and then I fixed it by [what you did: for example, calling each store lead, or running a short walkthrough]. The tool became the way we plan every week, and over my first year, late deliveries dropped from 18% to 7%.\n\nWhat I took from it is to bring in the people who will use a process before I launch it, not after. Now, before I change anything, I ask [who you check with now] what could go wrong on their end. As an operations manager, I'd be making bigger changes that affect more people, so that's a habit I'd bring with me from day one.\""
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 5,
+  "text": "\"When I moved Larkmont's weekly delivery plan from spreadsheets to a shared scheduling tool, I got the rollout wrong at first. We have 14 stores and two trucking partners, and I was so focused on getting the tool itself right that I didn't spend enough time preparing the people who had to use it. [Confirm or replace with what really happened: I sent out written instructions, switched everyone over at once, and assumed that was enough.]\n\nIt wasn't. [Confirm or replace: Some stores kept working from their old spreadsheets, so for a short time we had two versions of the plan, and a few deliveries got missed or mixed up.] That was on me. The stores hadn't done anything wrong; I hadn't shown them why the change mattered or checked that it worked for them.\n\nSo I owned it and fixed it. [Confirm or replace: I called the store leads, asked what was getting in their way, walked them through the tool using their own deliveries, and retired the old spreadsheet so there was only one plan to follow.]\n\nOnce we got past that, the shared plan became the way we work. In my first year, we cut late deliveries from 18% to 7%.\n\nWhat I took from it is that a new process isn't finished when it's built. It's finished when the people doing the work are actually using it. Now I involve them early, test with a small group first, and check in after launch. As an operations manager, that's how I'd approach any change with your team.\""
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 6,
+  "text": "When I started at Larkmont, one of my first big projects was moving our weekly delivery plan out of spreadsheets and into a shared scheduling tool. We had 14 stores and two trucking partners, and 18% of our deliveries were running late, so I was eager to fix it.\n\nMy mistake was in how I rolled it out. [What you got wrong, e.g., \"I switched all 14 stores at once and assumed one walkthrough would be enough.\"] As a result, [what happened, e.g., \"some stores kept working from the old spreadsheet, and we had deliveries show up that nobody was ready for.\"] That was on me. I had put my attention on the tool and not enough on the people who had to use it.\n\nOnce I saw the problem, I owned it with [who, e.g., \"my manager and the store leads\"], and then I [how you fixed it, e.g., \"called each store, found out where they were getting stuck, and kept one version of the schedule that everyone worked from.\"]\n\nWe got it working, and by the end of that first year late deliveries were down from 18% to 7%. But I'd have gotten there with less frustration if I had involved the stores from the start.\n\nWhat I took from it is that a new process isn't finished when it's launched. It's finished when the people using it can run it without you. Now, before I change anything, I [what you do differently, e.g., \"test it with a couple of stores first, ask what's confusing, and fix that before it goes to everyone.\"] That's how I'd approach changes in this role, too."
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 7,
+  "text": "\"When I joined Larkmont as Operations Coordinator in 2023, our weekly delivery plan for 14 stores and two trucking partners lived in spreadsheets, and 18% of our deliveries were running late. I took on moving the plan into a shared scheduling tool.\n\nWhere I failed was in the rollout. I was so focused on getting the tool right that I [what you got wrong, e.g., didn't ask store leads for input before we switched]. As a result, [what happened, e.g., some stores kept working from the old spreadsheet and we missed deliveries that week]. That was my responsibility. I had treated it as a systems project, when it was really a people project.\n\nI owned it with [who, e.g., my manager and the affected stores], and then I fixed it by [what you did, e.g., calling each store lead, walking them through the tool, and setting one cutoff date for the old spreadsheet].\n\nWe got there in the end: late deliveries went from 18% to 7% in the first year. But we would have had a smoother start if I'd brought people in earlier.\n\nWhat I took from it is that a new process only works if the people using it are ready for it. Now, before I change anything, I [your current habit, e.g., talk to the people who will use it and test it with one or two stores first]. As an operations manager, I'd bring that same approach to any change I lead.\""
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 8,
+  "text": "When I joined Larkmont Furniture in 2023, I took over delivery scheduling for 14 stores and two trucking partners. The weekly plan lived in spreadsheets, and one of my first big projects was moving it to a shared scheduling tool.\n\nMy failure was in how I handled that rollout. I focused on getting the tool set up correctly and didn't spend enough time with the people who had to use it. [What went wrong, in one or two sentences: for example, who kept using the old spreadsheet, or which delivery was missed.] The impact was [the cost: late deliveries, a frustrated store lead, hours of rework].\n\nThat was on me. I had treated it as a software change when it was really a change to people's daily routine. So I [what you did to fix it: for example, called each store lead, set a firm cutoff date for the spreadsheet, or walked the trucking partners through the tool].\n\nOnce everyone was working from the same plan, it became a big part of how we ran deliveries. Over my first year, we cut late deliveries from 18% to 7%.\n\nWhat I took from it is that a process isn't finished when it's built. It's finished when the people doing the work are actually using it. Now, before I change anything, I talk to the people it affects first, and I check in with them soon after launch instead of waiting for problems to reach me. I'd bring that same habit to this role, because an operations manager's plans only work if the team can run them."
+ },
+ {
+  "kind": "story",
+  "name": "plain",
+  "n": 9,
+  "text": "When I moved our weekly delivery plan at Larkmont from spreadsheets to a shared scheduling tool, I got part of the rollout wrong. We have 14 stores and two trucking partners, and everyone had their own way of working with the old spreadsheets. I put most of my attention into getting the tool set up correctly and not enough into getting people ready to use it.\n\nIt showed quickly. [What went wrong, in one or two sentences: for example, who kept using the old spreadsheet, and which delivery was missed or double-booked.] That was on me. I had treated it as a software change, when it was really a change to how people did their jobs every week.\n\nSo I owned it with the people affected, and then I fixed it. [What you did: for example, called each store lead, ran short walkthroughs, or set a firm date to retire the spreadsheet.] After that, [the result: for example, how long it took until everyone was working from the same plan].\n\nWe cut late deliveries from 18% to 7% in my first year, but I think we could have had a smoother start. What I took from it is to bring in the people who'll use a new process before it launches, ask them what could break, and check in closely for the first few weeks. As an operations manager, that's how I'd approach any change I was responsible for."
+ }
+]
