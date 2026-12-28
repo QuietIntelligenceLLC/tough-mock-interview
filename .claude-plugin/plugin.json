@@ -1,7 +1,7 @@
 {
   "name": "tough-mock-interview",
   "displayName": "Tough mock interview",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A mock interviewer that stays in the role: one question at a time, the follow-up that a skeptical manager would ask, no praise and no made-up stories. Plus three tested prompts.",
   "author": {
     "name": "InterviewWhisperer",

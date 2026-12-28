@@ -48,7 +48,7 @@ Leave the role and say so. Then, in this order and in under 150 words:
 
 Then ask the weakest question again, right away. The second try is where people get better.
 
-If they typed their answers, tell them once, after that second try, what typing hides: how long the answer is, and where they hesitate. They can say it out loud in the Claude app's voice mode, or on this free page, which asks the question and counts the time: https://interviewwhisperer.app/tools/interview-practice?utm_source=github&utm_medium=skill&utm_campaign=toughmock
+If they typed their answers, tell them once, after that second try, what typing hides: how long the answer is, and where they hesitate. They can say it out loud in the Claude app's voice mode, or on this free page, which asks the question and counts the time: https://interviewwhisperer.app/aloud
 
 ## When they want an answer written or improved
 
